@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T12:45:19.250134+00:00",
+ "generated_at": "2026-12-29T11:56:16.019901+00:00",
  "cinemas": {
   "Woki": {
    "city": "Bonn",
@@ -144,13 +144,6 @@
     "letterboxd": null
    },
    "showtimes": [
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T13:10:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=AA591000023RFGKYDT"
-    },
     {
      "cinema": "Cinedom",
      "city": "Köln",
@@ -356,13 +349,6 @@
     {
      "cinema": "Filmpalette",
      "city": "Köln",
-     "datetime": "2026-12-28T15:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=1332363123&showId=3758222125&bgswitch=false&resize=false"
-    },
-    {
-     "cinema": "Filmpalette",
-     "city": "Köln",
      "datetime": "2027-01-04T16:30:00+01:00",
      "language": "DE",
      "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=1332363123&showId=3758234084&bgswitch=false&resize=false"
@@ -473,6 +459,46 @@
    ]
   },
   {
+   "id": "tt15239678",
+   "title_de": "Dune: Part Two",
+   "title_original": "Dune: Part Two",
+   "year": 2024,
+   "release_date": "2024-02-27",
+   "runtime": 167,
+   "poster": "https://image.tmdb.org/t/p/w342/zYLP7Uiqz6XqoiQLAu4XQ6DRUMz.jpg",
+   "genres": [
+    "Science Fiction",
+    "Abenteuer"
+   ],
+   "age_rating": 12,
+   "overview_de": "Paul Atreides begibt sich mithilfe von Chani und den Fremen auf einen Rachefeldzug gegen die Verschwörer, die seine Familie vernichtet haben. Der junge Paul steht vor der Wahl zwischen der Liebe seines Lebens und dem Schicksal des gesamten Universums. Mit allen Mitteln aber muss er versuchen, eine schreckliche Zukunft zu verhindern – eine Zukunft, die niemand außer ihm vorhersehen kann.",
+   "overview_en": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+   "original_language": "en",
+   "countries": [
+    "US"
+   ],
+   "directors": [
+    "Denis Villeneuve"
+   ],
+   "tags": [],
+   "trailer_de": "https://www.youtube.com/watch?v=uEFq2Jp9YbE",
+   "trailer_en": "https://www.youtube.com/watch?v=U2Qp5pL3ovA",
+   "ratings": {
+    "imdb": 8.4,
+    "metascore": 79,
+    "letterboxd": null
+   },
+   "showtimes": [
+    {
+     "cinema": "Lichtspiele Kalk",
+     "city": "Köln",
+     "datetime": "2027-01-03T17:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132819543"
+    }
+   ]
+  },
+  {
    "id": "tt43598591",
    "title_de": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir",
    "title_original": "Lieblingsmenschen - Die außergewöhnliche Freundschaft von Agnes & Amir",
@@ -505,48 +531,6 @@
     "letterboxd": null
    },
    "showtimes": [
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-28T12:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484567"
-    },
-    {
-     "cinema": "Rex Lichtspieltheater",
-     "city": "Bonn",
-     "datetime": "2026-12-28T13:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132659431"
-    },
-    {
-     "cinema": "Cinenova",
-     "city": "Köln",
-     "datetime": "2026-12-28T14:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132621991"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T16:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=3D591000023RFGKYDT"
-    },
-    {
-     "cinema": "Weisshaus Kino",
-     "city": "Köln",
-     "datetime": "2026-12-28T17:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132612475"
-    },
-    {
-     "cinema": "Neue Filmbühne",
-     "city": "Bonn",
-     "datetime": "2026-12-28T20:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132663211"
-    },
     {
      "cinema": "Woki",
      "city": "Bonn",
@@ -653,6 +637,20 @@
      "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798897"
     },
     {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-01T15:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819353"
+    },
+    {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-01T16:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836445"
+    },
+    {
      "cinema": "Cinedom",
      "city": "Köln",
      "datetime": "2027-01-01T16:45:00+01:00",
@@ -665,6 +663,20 @@
      "datetime": "2027-01-02T12:00:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484575"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-02T15:40:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823173"
+    },
+    {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-02T16:15:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836455"
     },
     {
      "cinema": "Cinedom",
@@ -688,11 +700,32 @@
      "booking_url": "https://www.kinoheld.de/kino/bonn/bonner-kinemathek-brotfabrik/vorstellungen?showId=132399797"
     },
     {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-03T13:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819369"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-03T13:15:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823175"
+    },
+    {
      "cinema": "Weisshaus Kino",
      "city": "Köln",
      "datetime": "2027-01-03T14:00:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798917"
+    },
+    {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-03T16:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836465"
     },
     {
      "cinema": "Cinedom",
@@ -707,6 +740,13 @@
      "datetime": "2027-01-04T12:00:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484577"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-04T12:20:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823177"
     },
     {
      "cinema": "Cinedom",
@@ -730,6 +770,13 @@
      "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=131963325"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-05T15:20:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823179"
+    },
+    {
      "cinema": "Cinedom",
      "city": "Köln",
      "datetime": "2027-01-05T16:45:00+01:00",
@@ -737,11 +784,25 @@
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=BF691000023RFGKYDT"
     },
     {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-06T11:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819393"
+    },
+    {
      "cinema": "Woki",
      "city": "Bonn",
      "datetime": "2027-01-06T12:00:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484581"
+    },
+    {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-06T13:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836495"
     },
     {
      "cinema": "Cinedom",
@@ -896,6 +957,46 @@
    ]
   },
   {
+   "id": "tt0033467",
+   "title_de": "Citizen Kane",
+   "title_original": "Citizen Kane",
+   "year": 1941,
+   "release_date": "1941-04-17",
+   "runtime": 119,
+   "poster": "https://image.tmdb.org/t/p/w342/basmQJrxYpgfiDTwFBWmkzP96O1.jpg",
+   "genres": [
+    "Mystery",
+    "Drama"
+   ],
+   "age_rating": 12,
+   "overview_de": "»Rosebud« - das ist das letzte Wort, das Charles Foster Kane im Sterbebett auf seinem Schloss Xanadu haucht. \"Citizen Kane\" schildert die Geschichte des Zeitungsmagnaten, der die öffentliche Meinung Amerikas über Jahrzehnte beherrschte. Sein geschäftliches Leben begann mit viel Enthusiasmus und dem Bekenntnis zur Wahrheit und Unbestechlichkeit. Dann kam der Erfolg, mit ihm Ehrgeiz und schließlich, als er diesen nicht befriedigt sah, die Loslösung von seinen Prinzipien hin zur Korruption durch Macht. Der Reporter Jerry Thompson versucht, mehr über diesen geheimnisvollen Mann zu erfahren...",
+   "overview_en": "Newspaper magnate Charles Foster Kane is taken from his mother as a boy and made the ward of a rich industrialist. As a result, every well-meaning, tyrannical or self-destructive move he makes for the rest of his life appears in some way to be a reaction to that deeply wounding event.",
+   "original_language": "en",
+   "countries": [
+    "US"
+   ],
+   "directors": [
+    "Orson Welles"
+   ],
+   "tags": [],
+   "trailer_de": "https://www.youtube.com/watch?v=CqWvBbZ4Bj8",
+   "trailer_en": "https://www.youtube.com/watch?v=fAcLNMkzfTE",
+   "ratings": {
+    "imdb": 8.2,
+    "metascore": 100,
+    "letterboxd": null
+   },
+   "showtimes": [
+    {
+     "cinema": "Lichtspiele Kalk",
+     "city": "Köln",
+     "datetime": "2027-01-06T17:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132819563"
+    }
+   ]
+  },
+  {
    "id": "tt35003538",
    "title_de": "EPiC: Elvis Presley in Concert",
    "title_original": "EPiC: Elvis Presley in Concert",
@@ -933,6 +1034,116 @@
      "datetime": "2026-12-31T14:00:00+01:00",
      "language": "OmU",
      "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132486121"
+    }
+   ]
+  },
+  {
+   "id": "tt1205489",
+   "title_de": "Gran Torino",
+   "title_original": "Gran Torino",
+   "year": 2008,
+   "release_date": "2008-12-12",
+   "runtime": 116,
+   "poster": "https://image.tmdb.org/t/p/w342/rotZYrCliqDaqLWCyj6HEa8yHuT.jpg",
+   "genres": [
+    "Drama"
+   ],
+   "age_rating": 12,
+   "overview_de": "Der verwitwete Koreakrieg-Veteran Walt Kowalski ist ein verbitterter Misanthrop. Für die jüngere Generation hat er ob deren angeblicher Respektlosigkeit nur Verachtung übrig, das Verhältnis zu seinen eigenen Kindern ist eisig. Liebe und Zuneigung erfahren lediglich sein Hund Daisy, sein altes Sturmgewehr sowie sein pedantisch gepflegter Ford Gran Torino. Dass Kowalskis einst geliebtes Viertel zunehmend von Migranten vor allem aus Südostasien überschwemmt wird, ist dem pensionierten Fabrikarbeiter ein massiver Dorn im Auge. Beim Einzug einer koreanischen Familie ins Nachbarhaus, macht der rassistische Rentner auch keinen Hehl aus seiner Verachtung. Als deren halbwüchsiger Sohn Taoh im Zuge eines Initiationsrituals ausgerechnet Kowalskis geliebten Gran Torino stehlen soll, droht die angespannte Situation zu eskalieren ...",
+   "overview_en": "Disgruntled Korean War veteran Walt Kowalski sets out to reform his neighbor, Thao Lor, a Hmong teenager who tried to steal Kowalski's prized possession: a 1972 Gran Torino.",
+   "original_language": "en",
+   "countries": [
+    "US",
+    "DE"
+   ],
+   "directors": [
+    "Clint Eastwood"
+   ],
+   "tags": [],
+   "trailer_de": "https://www.youtube.com/watch?v=RysBetuKRm0",
+   "trailer_en": "https://www.youtube.com/watch?v=F8zue_BzNsw",
+   "ratings": {
+    "imdb": 8.1,
+    "metascore": 73,
+    "letterboxd": null
+   },
+   "showtimes": [
+    {
+     "cinema": "OFF Broadway",
+     "city": "Köln",
+     "datetime": "2027-01-02T20:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/off-broadway-kino-koeln/vorstellungen?showId=132798971"
+    },
+    {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-04T20:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819383"
+    },
+    {
+     "cinema": "OFF Broadway",
+     "city": "Köln",
+     "datetime": "2027-01-05T16:20:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/off-broadway-kino-koeln/vorstellungen?showId=132798989"
+    }
+   ]
+  },
+  {
+   "id": "tt38058097",
+   "title_de": "Club Kid",
+   "title_original": "Club Kid",
+   "year": 2026,
+   "release_date": "2026-11-04",
+   "runtime": 122,
+   "poster": "https://image.tmdb.org/t/p/w342/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+   "genres": [
+    "Drama",
+    "Komödie"
+   ],
+   "age_rating": 16,
+   "overview_de": "Das turbulente Leben eines exzessiv feiernden Club-Promoters in New York City gerät völlig aus den Fugen, als plötzlich der zehnjährige Sohn vor der Tür steht – von dessen Existenz er bislang nichts wusste.",
+   "overview_en": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+   "original_language": "en",
+   "countries": [
+    "US"
+   ],
+   "directors": [
+    "Jordan Firstman"
+   ],
+   "tags": [
+    "queer"
+   ],
+   "trailer_de": null,
+   "trailer_en": "https://www.youtube.com/watch?v=guKEdb_iRXw",
+   "ratings": {
+    "imdb": 8.1,
+    "metascore": 84,
+    "letterboxd": null
+   },
+   "showtimes": [
+    {
+     "cinema": "Filmpalette",
+     "city": "Köln",
+     "datetime": "2026-12-31T17:45:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=1332363123&showId=3750765070&bgswitch=false&resize=false"
+    },
+    {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-24T20:15:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819525"
+    },
+    {
+     "cinema": "OFF Broadway",
+     "city": "Köln",
+     "datetime": "2027-01-28T19:30:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/off-broadway-kino-koeln/vorstellungen?showId=131970291"
     }
    ]
   },
@@ -983,102 +1194,6 @@
      "datetime": "2027-03-15T19:00:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/81195000023GNFNDWF"
-    }
-   ]
-  },
-  {
-   "id": "tt38058097",
-   "title_de": "Club Kid",
-   "title_original": "Club Kid",
-   "year": 2026,
-   "release_date": "2026-11-04",
-   "runtime": 122,
-   "poster": "https://image.tmdb.org/t/p/w342/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-   "genres": [
-    "Drama",
-    "Komödie"
-   ],
-   "age_rating": 16,
-   "overview_de": "Das turbulente Leben eines exzessiv feiernden Club-Promoters in New York City gerät völlig aus den Fugen, als plötzlich der zehnjährige Sohn vor der Tür steht – von dessen Existenz er bislang nichts wusste.",
-   "overview_en": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-   "original_language": "en",
-   "countries": [
-    "US"
-   ],
-   "directors": [
-    "Jordan Firstman"
-   ],
-   "tags": [
-    "queer"
-   ],
-   "trailer_de": null,
-   "trailer_en": "https://www.youtube.com/watch?v=guKEdb_iRXw",
-   "ratings": {
-    "imdb": 8.1,
-    "metascore": 84,
-    "letterboxd": null
-   },
-   "showtimes": [
-    {
-     "cinema": "Filmpalette",
-     "city": "Köln",
-     "datetime": "2026-12-31T17:45:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=1332363123&showId=3750765070&bgswitch=false&resize=false"
-    },
-    {
-     "cinema": "OFF Broadway",
-     "city": "Köln",
-     "datetime": "2027-01-28T19:30:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/off-broadway-kino-koeln/vorstellungen?showId=131970291"
-    }
-   ]
-  },
-  {
-   "id": "tt1205489",
-   "title_de": "Gran Torino",
-   "title_original": "Gran Torino",
-   "year": 2008,
-   "release_date": "2008-12-12",
-   "runtime": 116,
-   "poster": "https://image.tmdb.org/t/p/w342/rotZYrCliqDaqLWCyj6HEa8yHuT.jpg",
-   "genres": [
-    "Drama"
-   ],
-   "age_rating": 12,
-   "overview_de": "Der verwitwete Koreakrieg-Veteran Walt Kowalski ist ein verbitterter Misanthrop. Für die jüngere Generation hat er ob deren angeblicher Respektlosigkeit nur Verachtung übrig, das Verhältnis zu seinen eigenen Kindern ist eisig. Liebe und Zuneigung erfahren lediglich sein Hund Daisy, sein altes Sturmgewehr sowie sein pedantisch gepflegter Ford Gran Torino. Dass Kowalskis einst geliebtes Viertel zunehmend von Migranten vor allem aus Südostasien überschwemmt wird, ist dem pensionierten Fabrikarbeiter ein massiver Dorn im Auge. Beim Einzug einer koreanischen Familie ins Nachbarhaus, macht der rassistische Rentner auch keinen Hehl aus seiner Verachtung. Als deren halbwüchsiger Sohn Taoh im Zuge eines Initiationsrituals ausgerechnet Kowalskis geliebten Gran Torino stehlen soll, droht die angespannte Situation zu eskalieren ...",
-   "overview_en": "Disgruntled Korean War veteran Walt Kowalski sets out to reform his neighbor, Thao Lor, a Hmong teenager who tried to steal Kowalski's prized possession: a 1972 Gran Torino.",
-   "original_language": "en",
-   "countries": [
-    "US",
-    "DE"
-   ],
-   "directors": [
-    "Clint Eastwood"
-   ],
-   "tags": [],
-   "trailer_de": "https://www.youtube.com/watch?v=RysBetuKRm0",
-   "trailer_en": "https://www.youtube.com/watch?v=F8zue_BzNsw",
-   "ratings": {
-    "imdb": 8.1,
-    "metascore": 73,
-    "letterboxd": null
-   },
-   "showtimes": [
-    {
-     "cinema": "OFF Broadway",
-     "city": "Köln",
-     "datetime": "2027-01-02T20:00:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/off-broadway-kino-koeln/vorstellungen?showId=132798971"
-    },
-    {
-     "cinema": "OFF Broadway",
-     "city": "Köln",
-     "datetime": "2027-01-05T16:20:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/off-broadway-kino-koeln/vorstellungen?showId=132798989"
     }
    ]
   },
@@ -1215,6 +1330,46 @@
    ]
   },
   {
+   "id": "tt1160419",
+   "title_de": "Dune",
+   "title_original": "Dune",
+   "year": 2021,
+   "release_date": "2021-09-15",
+   "runtime": 155,
+   "poster": "https://image.tmdb.org/t/p/w342/34Hr4bEzF30jd6sEvI4HihEUEI8.jpg",
+   "genres": [
+    "Science Fiction",
+    "Abenteuer"
+   ],
+   "age_rating": 12,
+   "overview_de": "„Dune“ erzählt die packende Geschichte des brillanten jungen Helden Paul Atreides, dem das Schicksal eine Rolle vorherbestimmt hat, von der er niemals geträumt hätte. Um die Zukunft seiner Familie und seines gesamten Volkes zu sichern, muss Paul auf den gefährlichsten Planeten des Universums reisen. Nur auf dieser Welt existiert ein wertvoller Rohstoff, der es der Menschheit ermöglichen könnte, ihr vollständiges geistiges Potenzial auszuschöpfen. Doch finstere Mächte wollen die Kontrolle über die kostbare Substanz an sich reißen. Es entbrennt ein erbitterter Kampf, den nur diejenigen überleben werden, die ihre eigenen Ängste besiegen.",
+   "overview_en": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+   "original_language": "en",
+   "countries": [
+    "US"
+   ],
+   "directors": [
+    "Denis Villeneuve"
+   ],
+   "tags": [],
+   "trailer_de": "https://www.youtube.com/watch?v=NHMCcXjD7Ak",
+   "trailer_en": "https://www.youtube.com/watch?v=w0HgHet0sxg",
+   "ratings": {
+    "imdb": 8.0,
+    "metascore": 74,
+    "letterboxd": null
+   },
+   "showtimes": [
+    {
+     "cinema": "Lichtspiele Kalk",
+     "city": "Köln",
+     "datetime": "2027-01-02T17:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132819531"
+    }
+   ]
+  },
+  {
    "id": "tt31378509",
    "title_de": "Dune: Part Three",
    "title_original": "Dune: Part Three",
@@ -1247,153 +1402,6 @@
     "letterboxd": null
    },
    "showtimes": [
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T13:00:00+01:00",
-     "language": "OV",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/5B195000023GNFNDWF"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T13:10:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=3A491000023RFGKYDT"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-28T14:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484483"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T14:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/FD195000023GNFNDWF"
-    },
-    {
-     "cinema": "Lichtspiele Kalk",
-     "city": "Köln",
-     "datetime": "2026-12-28T16:00:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132632581"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-28T16:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484485"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T16:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=72591000023RFGKYDT"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T17:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/8CB85000023GNFNDWF"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T17:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=04591000023RFGKYDT"
-    },
-    {
-     "cinema": "Cinenova",
-     "city": "Köln",
-     "datetime": "2026-12-28T17:30:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132621947"
-    },
-    {
-     "cinema": "Lichtspiele Kalk",
-     "city": "Köln",
-     "datetime": "2026-12-28T19:00:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132632583"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T19:15:00+01:00",
-     "language": "OV",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/AA195000023GNFNDWF"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T19:40:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=33591000023RFGKYDT"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-28T19:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484487"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T20:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/1DB85000023GNFNDWF"
-    },
-    {
-     "cinema": "Cinenova",
-     "city": "Köln",
-     "datetime": "2026-12-28T20:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132621949"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T20:10:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=D2591000023RFGKYDT"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T20:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=2B491000023RFGKYDT"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T21:40:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/9D195000023GNFNDWF"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T22:45:00+01:00",
-     "language": "OV",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/0B195000023GNFNDWF"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-28T23:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484489"
-    },
     {
      "cinema": "Cinedom",
      "city": "Köln",
@@ -1703,6 +1711,13 @@
      "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/68295000023GNFNDWF"
     },
     {
+     "cinema": "Lichtspiele Kalk",
+     "city": "Köln",
+     "datetime": "2026-12-31T12:30:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132819527"
+    },
+    {
      "cinema": "Cinedom",
      "city": "Köln",
      "datetime": "2026-12-31T12:45:00+01:00",
@@ -1836,6 +1851,13 @@
      "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/D8295000023GNFNDWF"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-01T20:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132838081"
+    },
+    {
      "cinema": "Cinedom",
      "city": "Köln",
      "datetime": "2027-01-01T20:10:00+01:00",
@@ -1927,6 +1949,13 @@
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=70691000023RFGKYDT"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-02T17:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823123"
+    },
+    {
      "cinema": "Kinopolis Bad Godesberg",
      "city": "Bonn",
      "datetime": "2027-01-02T19:15:00+01:00",
@@ -1955,11 +1984,25 @@
      "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/E8295000023GNFNDWF"
     },
     {
+     "cinema": "Lichtspiele Kalk",
+     "city": "Köln",
+     "datetime": "2027-01-02T20:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132819533"
+    },
+    {
      "cinema": "Cinedom",
      "city": "Köln",
      "datetime": "2027-01-02T20:10:00+01:00",
      "language": "DE",
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=3D691000023RFGKYDT"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-02T20:30:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823125"
     },
     {
      "cinema": "Cinedom",
@@ -2060,6 +2103,13 @@
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=80691000023RFGKYDT"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-03T17:10:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823127"
+    },
+    {
      "cinema": "Cinedom",
      "city": "Köln",
      "datetime": "2027-01-03T19:40:00+01:00",
@@ -2086,6 +2136,20 @@
      "datetime": "2027-01-03T20:10:00+01:00",
      "language": "DE",
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=4D691000023RFGKYDT"
+    },
+    {
+     "cinema": "Lichtspiele Kalk",
+     "city": "Köln",
+     "datetime": "2027-01-03T20:15:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132819545"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-03T20:15:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823129"
     },
     {
      "cinema": "Cinedom",
@@ -2137,6 +2201,13 @@
      "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/A8295000023GNFNDWF"
     },
     {
+     "cinema": "Lichtspiele Kalk",
+     "city": "Köln",
+     "datetime": "2027-01-04T16:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132819547"
+    },
+    {
      "cinema": "Woki",
      "city": "Bonn",
      "datetime": "2027-01-04T16:30:00+01:00",
@@ -2151,11 +2222,25 @@
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=FC691000023RFGKYDT"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-04T16:50:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823131"
+    },
+    {
      "cinema": "Cinedom",
      "city": "Köln",
      "datetime": "2027-01-04T17:00:00+01:00",
      "language": "DE",
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=90691000023RFGKYDT"
+    },
+    {
+     "cinema": "Lichtspiele Kalk",
+     "city": "Köln",
+     "datetime": "2027-01-04T19:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132819549"
     },
     {
      "cinema": "Cinedom",
@@ -2177,6 +2262,13 @@
      "datetime": "2027-01-04T20:00:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/09295000023GNFNDWF"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-04T20:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823133"
     },
     {
      "cinema": "Cinedom",
@@ -2242,6 +2334,20 @@
      "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/B8295000023GNFNDWF"
     },
     {
+     "cinema": "Lichtspiele Kalk",
+     "city": "Köln",
+     "datetime": "2027-01-05T16:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132819555"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-05T16:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823135"
+    },
+    {
      "cinema": "Woki",
      "city": "Bonn",
      "datetime": "2027-01-05T16:30:00+01:00",
@@ -2261,6 +2367,13 @@
      "datetime": "2027-01-05T17:00:00+01:00",
      "language": "DE",
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=A0691000023RFGKYDT"
+    },
+    {
+     "cinema": "Lichtspiele Kalk",
+     "city": "Köln",
+     "datetime": "2027-01-05T19:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132819557"
     },
     {
      "cinema": "Cinedom",
@@ -2289,6 +2402,13 @@
      "datetime": "2027-01-05T20:10:00+01:00",
      "language": "DE",
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=6D691000023RFGKYDT"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-05T20:30:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823137"
     },
     {
      "cinema": "Cinedom",
@@ -2368,6 +2488,13 @@
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=1D691000023RFGKYDT"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-06T17:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823139"
+    },
+    {
      "cinema": "Cinedom",
      "city": "Köln",
      "datetime": "2027-01-06T17:00:00+01:00",
@@ -2380,6 +2507,13 @@
      "datetime": "2027-01-06T19:15:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/FE195000023GNFNDWF"
+    },
+    {
+     "cinema": "Lichtspiele Kalk",
+     "city": "Köln",
+     "datetime": "2027-01-06T19:15:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132819565"
     },
     {
      "cinema": "Cinedom",
@@ -2408,6 +2542,13 @@
      "datetime": "2027-01-06T20:10:00+01:00",
      "language": "DE",
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=7D691000023RFGKYDT"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-06T20:30:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823141"
     },
     {
      "cinema": "Cinedom",
@@ -2470,55 +2611,6 @@
     "letterboxd": null
    },
    "showtimes": [
-    {
-     "cinema": "OFF Broadway",
-     "city": "Köln",
-     "datetime": "2026-12-28T16:00:00+01:00",
-     "language": "OV",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/off-broadway-kino-koeln/vorstellungen?showId=132612519"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T16:20:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=55591000023RFGKYDT"
-    },
-    {
-     "cinema": "Cinenova",
-     "city": "Köln",
-     "datetime": "2026-12-28T16:30:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132622035"
-    },
-    {
-     "cinema": "OFF Broadway",
-     "city": "Köln",
-     "datetime": "2026-12-28T19:00:00+01:00",
-     "language": "OV",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/off-broadway-kino-koeln/vorstellungen?showId=132612523"
-    },
-    {
-     "cinema": "Rex Lichtspieltheater",
-     "city": "Bonn",
-     "datetime": "2026-12-28T19:30:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132659437"
-    },
-    {
-     "cinema": "Odeon",
-     "city": "Köln",
-     "datetime": "2026-12-28T19:30:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132621229"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T19:45:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/22195000023GNFNDWF"
-    },
     {
      "cinema": "OFF Broadway",
      "city": "Köln",
@@ -2625,6 +2717,13 @@
      "booking_url": "https://www.kinoheld.de/kino/koeln/off-broadway-kino-koeln/vorstellungen?showId=132798959"
     },
     {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-01T19:20:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819357"
+    },
+    {
      "cinema": "OFF Broadway",
      "city": "Köln",
      "datetime": "2027-01-02T16:20:00+01:00",
@@ -2639,6 +2738,13 @@
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=51691000023RFGKYDT"
     },
     {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-02T19:20:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819365"
+    },
+    {
      "cinema": "Odeon",
      "city": "Köln",
      "datetime": "2027-01-02T19:30:00+01:00",
@@ -2646,11 +2752,32 @@
      "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799221"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-02T20:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823227"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-03T13:45:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823229"
+    },
+    {
      "cinema": "Cinedom",
      "city": "Köln",
      "datetime": "2027-01-03T16:20:00+01:00",
      "language": "DE",
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=61691000023RFGKYDT"
+    },
+    {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-03T18:30:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819375"
     },
     {
      "cinema": "OFF Broadway",
@@ -2665,6 +2792,13 @@
      "datetime": "2027-01-03T19:30:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799251"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-04T15:20:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823231"
     },
     {
      "cinema": "OFF Broadway",
@@ -2691,7 +2825,7 @@
      "cinema": "Kinopolis Bad Godesberg",
      "city": "Bonn",
      "datetime": "2027-01-04T19:45:00+01:00",
-     "language": "DE",
+     "language": "OmU",
      "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/C7295000023GNFNDWF"
     },
     {
@@ -2709,11 +2843,25 @@
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=81691000023RFGKYDT"
     },
     {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-05T19:30:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819391"
+    },
+    {
      "cinema": "Odeon",
      "city": "Köln",
      "datetime": "2027-01-05T19:30:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799295"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-06T13:30:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823233"
     },
     {
      "cinema": "OFF Broadway",
@@ -2728,6 +2876,13 @@
      "datetime": "2027-01-06T16:20:00+01:00",
      "language": "DE",
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=91691000023RFGKYDT"
+    },
+    {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-06T19:30:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836501"
     },
     {
      "cinema": "Odeon",
@@ -3185,349 +3340,6 @@
    ]
   },
   {
-   "id": "tt32558705",
-   "title_de": "Die Tribute von Panem: Sunrise on the Reaping",
-   "title_original": "The Hunger Games: Sunrise on the Reaping",
-   "year": 2026,
-   "release_date": "2026-11-18",
-   "runtime": 159,
-   "poster": "https://image.tmdb.org/t/p/w342/znMq5ymvYSejH4gW72gD70lj8x2.jpg",
-   "genres": [
-    "Science Fiction",
-    "Action",
-    "Abenteuer"
-   ],
-   "age_rating": 12,
-   "overview_de": "Kehren Sie in die Welt von Panem zurück – 24 Jahre vor den Ereignissen von „Die Tribute von Panem“ –, beginnend am Morgen der Ernte für die 50. Hungerspiele, auch bekannt als das zweite Jubel-Jubiläum.",
-   "overview_en": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-   "original_language": "en",
-   "countries": [
-    "US",
-    "DE"
-   ],
-   "directors": [
-    "Francis Lawrence"
-   ],
-   "tags": [],
-   "trailer_de": "https://www.youtube.com/watch?v=Lk9nOAKNxgE",
-   "trailer_en": "https://www.youtube.com/watch?v=Dr060OLTodE",
-   "ratings": {
-    "imdb": 7.6,
-    "metascore": 56,
-    "letterboxd": null
-   },
-   "showtimes": [
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T17:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/2C195000023GNFNDWF"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T19:40:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=77591000023RFGKYDT"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-28T20:00:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484331"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-28T23:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484431"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-29T17:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/3C195000023GNFNDWF"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-29T19:40:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=87591000023RFGKYDT"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-29T20:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484433"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-29T23:15:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484333"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-30T17:45:00+01:00",
-     "language": "OV",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/EC195000023GNFNDWF"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-30T19:40:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=97591000023RFGKYDT"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-30T20:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484435"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-30T23:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484437"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-31T10:20:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=B1691000023RFGKYDT"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-31T11:15:00+01:00",
-     "language": "OV",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/D6295000023GNFNDWF"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-31T13:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/B3295000023GNFNDWF"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-31T16:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484439"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-31T19:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484441"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2027-01-01T17:45:00+01:00",
-     "language": "OV",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/8E195000023GNFNDWF"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2027-01-01T19:10:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=C1691000023RFGKYDT"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2027-01-01T20:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484443"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2027-01-01T22:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/73295000023GNFNDWF"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2027-01-02T17:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/6C295000023GNFNDWF"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2027-01-02T19:10:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=D1691000023RFGKYDT"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2027-01-02T20:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484445"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2027-01-02T22:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/83295000023GNFNDWF"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2027-01-02T23:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484447"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2027-01-03T17:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/7C295000023GNFNDWF"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2027-01-03T19:10:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=E1691000023RFGKYDT"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2027-01-03T20:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484449"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2027-01-03T22:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/93295000023GNFNDWF"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2027-01-03T23:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484451"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2027-01-04T17:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/8C295000023GNFNDWF"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2027-01-04T19:10:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=F1691000023RFGKYDT"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2027-01-04T20:00:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484335"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2027-01-04T23:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484453"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2027-01-05T17:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/9C295000023GNFNDWF"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2027-01-05T19:10:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=02691000023RFGKYDT"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2027-01-05T20:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484455"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2027-01-05T22:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/A3295000023GNFNDWF"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2027-01-05T23:15:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484337"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2027-01-06T17:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/9E195000023GNFNDWF"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2027-01-06T19:10:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=12691000023RFGKYDT"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2027-01-06T20:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484457"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2027-01-06T23:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484459"
-    }
-   ]
-  },
-  {
    "id": "tt26188684",
    "title_de": "Sieben Winter in Teheran",
    "title_original": "هفت زمستان در تهران",
@@ -3854,20 +3666,6 @@
    },
    "showtimes": [
     {
-     "cinema": "Bonner Kinemathek",
-     "city": "Bonn",
-     "datetime": "2026-12-28T17:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/bonner-kinemathek-brotfabrik/vorstellungen?showId=132200919"
-    },
-    {
-     "cinema": "Filmpalette",
-     "city": "Köln",
-     "datetime": "2026-12-28T18:15:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=1332363123&showId=3758212620&bgswitch=false&resize=false"
-    },
-    {
      "cinema": "Filmpalette",
      "city": "Köln",
      "datetime": "2026-12-29T18:15:00+01:00",
@@ -3924,6 +3722,13 @@
      "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=1332363123&showId=3758269998&bgswitch=false&resize=false"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-05T13:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823201"
+    },
+    {
      "cinema": "Bonner Kinemathek",
      "city": "Bonn",
      "datetime": "2027-01-06T17:30:00+01:00",
@@ -3936,6 +3741,47 @@
      "datetime": "2027-01-06T19:15:00+01:00",
      "language": "OmU",
      "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=1332363123&showId=3758234128&bgswitch=false&resize=false"
+    }
+   ]
+  },
+  {
+   "id": "tt0095159",
+   "title_de": "Ein Fisch namens Wanda",
+   "title_original": "A Fish Called Wanda",
+   "year": 1988,
+   "release_date": "1988-07-15",
+   "runtime": 108,
+   "poster": "https://image.tmdb.org/t/p/w342/aGecKl9WbzVMwKcpmlCIFH9gfxM.jpg",
+   "genres": [
+    "Komödie",
+    "Krimi"
+   ],
+   "age_rating": 16,
+   "overview_de": "Dem schmierigen Ganoven George gelingt der ganz große Coup. Zusammen mit seinem Bruder, dem stotternden Tierschutzaktivisten Ken seiner Geliebten Wanda und deren Bruder Otto, einem pseudointellektuellen Ex-CIA-Killer, gelingt es ihm, Juwelen im Wert von 13 Millionen Pfund zu rauben. Anschließend wird die Beute in einem abgelegenen Versteck gut verwahrt, danach will man weitersehen. Doch George kehrt noch einmal zurück und nimmt die kostbaren Klunker an sich, denn er traut Otto nicht über den Weg. Völlig berechtigt, wie sich herausstellt, da dieser mitnichten mit Wanda verwandt ist und mit ihr zusammen die ganze Zeit über ein doppeltes Spiel gespielt hat.",
+   "overview_en": "While a diamond advocate attempts to steal a collection of diamonds, troubles arise when he realises he’s not the only one after the collection.",
+   "original_language": "en",
+   "countries": [
+    "GB",
+    "US"
+   ],
+   "directors": [
+    "Charles Crichton"
+   ],
+   "tags": [],
+   "trailer_de": null,
+   "trailer_en": "https://www.youtube.com/watch?v=0WTwVpEEMps",
+   "ratings": {
+    "imdb": 7.5,
+    "metascore": 80,
+    "letterboxd": null
+   },
+   "showtimes": [
+    {
+     "cinema": "Lichtspiele Kalk",
+     "city": "Köln",
+     "datetime": "2027-01-03T15:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132819541"
     }
    ]
   },
@@ -4255,6 +4101,362 @@
    ]
   },
   {
+   "id": "tt35410859",
+   "title_de": "Fjord",
+   "title_original": "Fjord",
+   "year": 2026,
+   "release_date": "2026-06-13",
+   "runtime": 147,
+   "poster": "https://image.tmdb.org/t/p/w342/rIhqYAVPmMQaTCiBJI5o21KDFM2.jpg",
+   "genres": [
+    "Drama"
+   ],
+   "age_rating": 12,
+   "overview_de": "Nach dem Tod von Mihais Eltern lassen Mihai und Lisbet Gheorghiu ihr Leben in Rumänien hinter sich und ziehen mit ihren Kindern in ein abgelegenes Dorf in Norwegen – in der Hoffnung, in der Nähe von Lisbets Familie einen Neuanfang zu wagen. Dort kommen sie ihren Nachbarn, der Familie Halberg, näher, deren Herzlichkeit ihnen Hoffnung auf einen neuen Anfang gibt. Doch der zerbrechliche Frieden gerät ins Wanken, als die kleine Tochter der Familie Gheorghiu, Elia, mit blauen Flecken am Körper in der Schule erscheint.",
+   "overview_en": "Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family’s young daughter, Elia, arrives at school covered in bruises.",
+   "original_language": "ro",
+   "countries": [
+    "RO",
+    "NO",
+    "FR"
+   ],
+   "directors": [
+    "Cristian Mungiu"
+   ],
+   "tags": [],
+   "trailer_de": null,
+   "trailer_en": "https://www.youtube.com/watch?v=frg59VOungA",
+   "ratings": {
+    "imdb": 7.4,
+    "metascore": 78,
+    "letterboxd": null
+   },
+   "showtimes": [
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-01T17:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132838085"
+    }
+   ]
+  },
+  {
+   "id": "tt32558705",
+   "title_de": "Die Tribute von Panem: Sunrise on the Reaping",
+   "title_original": "The Hunger Games: Sunrise on the Reaping",
+   "year": 2026,
+   "release_date": "2026-11-18",
+   "runtime": 159,
+   "poster": "https://image.tmdb.org/t/p/w342/kXsJlcEW6pgt98TMkQwSz6eipNS.jpg",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Abenteuer"
+   ],
+   "age_rating": 12,
+   "overview_de": "Kehren Sie in die Welt von Panem zurück – 24 Jahre vor den Ereignissen von „Die Tribute von Panem“ –, beginnend am Morgen der Ernte für die 50. Hungerspiele, auch bekannt als das zweite Jubel-Jubiläum.",
+   "overview_en": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
+   "original_language": "en",
+   "countries": [
+    "US",
+    "DE"
+   ],
+   "directors": [
+    "Francis Lawrence"
+   ],
+   "tags": [],
+   "trailer_de": "https://www.youtube.com/watch?v=Lk9nOAKNxgE",
+   "trailer_en": "https://www.youtube.com/watch?v=Dr060OLTodE",
+   "ratings": {
+    "imdb": 7.3,
+    "metascore": 55,
+    "letterboxd": null
+   },
+   "showtimes": [
+    {
+     "cinema": "Kinopolis Bad Godesberg",
+     "city": "Bonn",
+     "datetime": "2026-12-29T17:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/3C195000023GNFNDWF"
+    },
+    {
+     "cinema": "Cinedom",
+     "city": "Köln",
+     "datetime": "2026-12-29T19:40:00+01:00",
+     "language": "DE",
+     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=87591000023RFGKYDT"
+    },
+    {
+     "cinema": "Woki",
+     "city": "Bonn",
+     "datetime": "2026-12-29T20:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484433"
+    },
+    {
+     "cinema": "Woki",
+     "city": "Bonn",
+     "datetime": "2026-12-29T23:15:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484333"
+    },
+    {
+     "cinema": "Kinopolis Bad Godesberg",
+     "city": "Bonn",
+     "datetime": "2026-12-30T17:45:00+01:00",
+     "language": "OV",
+     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/EC195000023GNFNDWF"
+    },
+    {
+     "cinema": "Cinedom",
+     "city": "Köln",
+     "datetime": "2026-12-30T19:40:00+01:00",
+     "language": "DE",
+     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=97591000023RFGKYDT"
+    },
+    {
+     "cinema": "Woki",
+     "city": "Bonn",
+     "datetime": "2026-12-30T20:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484435"
+    },
+    {
+     "cinema": "Woki",
+     "city": "Bonn",
+     "datetime": "2026-12-30T23:15:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484437"
+    },
+    {
+     "cinema": "Cinedom",
+     "city": "Köln",
+     "datetime": "2026-12-31T10:20:00+01:00",
+     "language": "DE",
+     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=B1691000023RFGKYDT"
+    },
+    {
+     "cinema": "Kinopolis Bad Godesberg",
+     "city": "Bonn",
+     "datetime": "2026-12-31T11:15:00+01:00",
+     "language": "OV",
+     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/D6295000023GNFNDWF"
+    },
+    {
+     "cinema": "Kinopolis Bad Godesberg",
+     "city": "Bonn",
+     "datetime": "2026-12-31T13:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/B3295000023GNFNDWF"
+    },
+    {
+     "cinema": "Woki",
+     "city": "Bonn",
+     "datetime": "2026-12-31T16:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484439"
+    },
+    {
+     "cinema": "Woki",
+     "city": "Bonn",
+     "datetime": "2026-12-31T19:15:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484441"
+    },
+    {
+     "cinema": "Kinopolis Bad Godesberg",
+     "city": "Bonn",
+     "datetime": "2027-01-01T17:45:00+01:00",
+     "language": "OV",
+     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/8E195000023GNFNDWF"
+    },
+    {
+     "cinema": "Cinedom",
+     "city": "Köln",
+     "datetime": "2027-01-01T19:10:00+01:00",
+     "language": "DE",
+     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=C1691000023RFGKYDT"
+    },
+    {
+     "cinema": "Woki",
+     "city": "Bonn",
+     "datetime": "2027-01-01T20:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484443"
+    },
+    {
+     "cinema": "Kinopolis Bad Godesberg",
+     "city": "Bonn",
+     "datetime": "2027-01-01T22:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/73295000023GNFNDWF"
+    },
+    {
+     "cinema": "Kinopolis Bad Godesberg",
+     "city": "Bonn",
+     "datetime": "2027-01-02T17:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/6C295000023GNFNDWF"
+    },
+    {
+     "cinema": "Cinedom",
+     "city": "Köln",
+     "datetime": "2027-01-02T19:10:00+01:00",
+     "language": "DE",
+     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=D1691000023RFGKYDT"
+    },
+    {
+     "cinema": "Woki",
+     "city": "Bonn",
+     "datetime": "2027-01-02T20:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484445"
+    },
+    {
+     "cinema": "Kinopolis Bad Godesberg",
+     "city": "Bonn",
+     "datetime": "2027-01-02T22:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/83295000023GNFNDWF"
+    },
+    {
+     "cinema": "Woki",
+     "city": "Bonn",
+     "datetime": "2027-01-02T23:15:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484447"
+    },
+    {
+     "cinema": "Kinopolis Bad Godesberg",
+     "city": "Bonn",
+     "datetime": "2027-01-03T17:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/7C295000023GNFNDWF"
+    },
+    {
+     "cinema": "Cinedom",
+     "city": "Köln",
+     "datetime": "2027-01-03T19:10:00+01:00",
+     "language": "DE",
+     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=E1691000023RFGKYDT"
+    },
+    {
+     "cinema": "Woki",
+     "city": "Bonn",
+     "datetime": "2027-01-03T20:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484449"
+    },
+    {
+     "cinema": "Kinopolis Bad Godesberg",
+     "city": "Bonn",
+     "datetime": "2027-01-03T22:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/93295000023GNFNDWF"
+    },
+    {
+     "cinema": "Woki",
+     "city": "Bonn",
+     "datetime": "2027-01-03T23:15:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484451"
+    },
+    {
+     "cinema": "Kinopolis Bad Godesberg",
+     "city": "Bonn",
+     "datetime": "2027-01-04T17:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/8C295000023GNFNDWF"
+    },
+    {
+     "cinema": "Cinedom",
+     "city": "Köln",
+     "datetime": "2027-01-04T19:10:00+01:00",
+     "language": "DE",
+     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=F1691000023RFGKYDT"
+    },
+    {
+     "cinema": "Woki",
+     "city": "Bonn",
+     "datetime": "2027-01-04T20:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484335"
+    },
+    {
+     "cinema": "Woki",
+     "city": "Bonn",
+     "datetime": "2027-01-04T23:15:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484453"
+    },
+    {
+     "cinema": "Kinopolis Bad Godesberg",
+     "city": "Bonn",
+     "datetime": "2027-01-05T17:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/9C295000023GNFNDWF"
+    },
+    {
+     "cinema": "Cinedom",
+     "city": "Köln",
+     "datetime": "2027-01-05T19:10:00+01:00",
+     "language": "DE",
+     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=02691000023RFGKYDT"
+    },
+    {
+     "cinema": "Woki",
+     "city": "Bonn",
+     "datetime": "2027-01-05T20:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484455"
+    },
+    {
+     "cinema": "Kinopolis Bad Godesberg",
+     "city": "Bonn",
+     "datetime": "2027-01-05T22:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/A3295000023GNFNDWF"
+    },
+    {
+     "cinema": "Woki",
+     "city": "Bonn",
+     "datetime": "2027-01-05T23:15:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484337"
+    },
+    {
+     "cinema": "Kinopolis Bad Godesberg",
+     "city": "Bonn",
+     "datetime": "2027-01-06T17:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/9E195000023GNFNDWF"
+    },
+    {
+     "cinema": "Cinedom",
+     "city": "Köln",
+     "datetime": "2027-01-06T19:10:00+01:00",
+     "language": "DE",
+     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=12691000023RFGKYDT"
+    },
+    {
+     "cinema": "Woki",
+     "city": "Bonn",
+     "datetime": "2027-01-06T20:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484457"
+    },
+    {
+     "cinema": "Woki",
+     "city": "Bonn",
+     "datetime": "2027-01-06T23:15:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484459"
+    }
+   ]
+  },
+  {
    "id": "tt37304295",
    "title_de": "Vaterland",
    "title_original": "Fatherland",
@@ -4314,6 +4516,13 @@
      "datetime": "2027-01-01T16:30:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/bonn/bonner-kinemathek-brotfabrik/vorstellungen?showId=132399783"
+    },
+    {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-02T13:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836451"
     },
     {
      "cinema": "Filmpalette",
@@ -4388,6 +4597,49 @@
      "datetime": "2027-03-12T20:30:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132619467"
+    }
+   ]
+  },
+  {
+   "id": "tt0290673",
+   "title_de": "Irreversibel",
+   "title_original": "Irréversible",
+   "year": 2002,
+   "release_date": "2002-05-22",
+   "runtime": 97,
+   "poster": "https://image.tmdb.org/t/p/w342/10v7FpcI0s3KzdNzgG3MFBGHdOh.jpg",
+   "genres": [
+    "Drama",
+    "Thriller",
+    "Krimi"
+   ],
+   "age_rating": 18,
+   "overview_de": "Auf einer Party hat Alex einen heftigen Streit mit ihrem Freund Marcus und geht daraufhin allein nach Hause. Das erweist sich als folgenschwerer Fehler, denn Alex wird auf dem Heimweg in einer Straßenunterführung vom Zuhälter Le Tenja vergewaltigt. Als Marcus und Alex’ Ex-Mann Pierre davon erfahren, machen sich die Beiden auf die Suche nach dem Täter. Sie werden fündig – der Vergewaltiger verkehrt im Rectum, einem düsteren Sado-Maso-Club der Schwulenszene ...",
+   "overview_en": "A woman’s lover and her ex-boyfriend take justice into their own hands after she becomes the victim of a rapist. Because some acts can’t be undone. Because man is an animal. Because the desire for vengeance is a natural impulse. Because most crimes remain unpunished.",
+   "original_language": "fr",
+   "countries": [
+    "FR"
+   ],
+   "directors": [
+    "Gaspar Noé"
+   ],
+   "tags": [
+    "queer"
+   ],
+   "trailer_de": "https://www.youtube.com/watch?v=TtZDh5fjrrs",
+   "trailer_en": "https://www.youtube.com/watch?v=e9D7hvIwgj4",
+   "ratings": {
+    "imdb": 7.3,
+    "metascore": 51,
+    "letterboxd": null
+   },
+   "showtimes": [
+    {
+     "cinema": "Lichtspiele Kalk",
+     "city": "Köln",
+     "datetime": "2027-01-05T22:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132819559"
     }
    ]
   },
@@ -4487,20 +4739,6 @@
    },
    "showtimes": [
     {
-     "cinema": "Cinenova",
-     "city": "Köln",
-     "datetime": "2026-12-28T13:00:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132622029"
-    },
-    {
-     "cinema": "Kölner Filmhaus",
-     "city": "Köln",
-     "datetime": "2026-12-28T16:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2434537641&showId=3736564965&bgswitch=false&resize=false"
-    },
-    {
      "cinema": "Kölner Filmhaus",
      "city": "Köln",
      "datetime": "2026-12-29T16:15:00+01:00",
@@ -4522,6 +4760,13 @@
      "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132659453"
     },
     {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-03T11:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819367"
+    },
+    {
      "cinema": "Odeon",
      "city": "Köln",
      "datetime": "2027-01-03T12:00:00+01:00",
@@ -4534,6 +4779,13 @@
      "datetime": "2027-01-05T14:00:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799279"
+    },
+    {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-05T16:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819387"
     },
     {
      "cinema": "Weisshaus Kino",
@@ -4551,13 +4803,13 @@
    "year": 2026,
    "release_date": "2026-11-11",
    "runtime": 116,
-   "poster": "https://image.tmdb.org/t/p/w342/mQQUKnQjsU4VMEiSTURmFJEUoa6.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/dXn5SlAiL9JiOpeH6LC7wCTqbCp.jpg",
    "genres": [
     "Fantasy",
     "Komödie"
    ],
    "age_rating": 12,
-   "overview_de": "Johnny Depp wird in dieser Dickens-Verfilmung zum alten grantigen Geizkragen Ebenezer Scrooge.  Der verbitterte, knauserige Geizhals Ebenezer Scrooge verachtet das Weihnachtsfest und behandelt seine Mitmenschen kalt. Am Heiligen Abend wird er von mysteriösen übernatürlichen Mächten heimgesucht. Auf einer fantastischen Reise durch seine Vergangenheit, Gegenwart und Zukunft wird er mit den Konsequenzen seines Handelns konfrontiert. Er muss sich seinen eigenen Entscheidungen stellen, um noch eine Chance auf Erlösung und innere Wandlung zu erhalten.",
+   "overview_de": "Der verbitterte, knauserige Geizhals Ebenezer Scrooge (Johnny Depp) verachtet das Weihnachtsfest und behandelt seine Mitmenschen kalt. Am Heiligen Abend wird er von mysteriösen übernatürlichen Mächten heimgesucht. Auf einer fantastischen Reise durch seine Vergangenheit, Gegenwart und Zukunft wird er mit den Konsequenzen seines Handelns konfrontiert. Er muss sich seinen eigenen Entscheidungen stellen, um noch eine Chance auf Erlösung und innere Wandlung zu erhalten.",
    "overview_en": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
    "original_language": "en",
    "countries": [
@@ -4576,20 +4828,6 @@
     "letterboxd": null
    },
    "showtimes": [
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T16:40:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=A1591000023RFGKYDT"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T18:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/72195000023GNFNDWF"
-    },
     {
      "cinema": "Cinedom",
      "city": "Köln",
@@ -4782,6 +5020,54 @@
    ]
   },
   {
+   "id": "tt0091474",
+   "title_de": "Blutmond",
+   "title_original": "Manhunter",
+   "year": 1986,
+   "release_date": "1986-08-15",
+   "runtime": 119,
+   "poster": "https://image.tmdb.org/t/p/w342/AcXYpbmUyI62mZyU057nSjzC2RV.jpg",
+   "genres": [
+    "Krimi",
+    "Horror",
+    "Thriller"
+   ],
+   "age_rating": 16,
+   "overview_de": "Zwei Familien werden bei Vollmond auf grässliche Weise ermordet. Das FBI zieht den demissionierten Profiler Graham hinzu, der fast selbst den Verstand verlor, als er Serienmörder Dr. Hannibal Lecter zur Strecke brachte. Graham nimmt mit Lecter Kontakt auf, der ihn hintergeht und seine Adresse an den Mörder weiter gibt. Graham rückt dem Killer näher, der den Journalisten Lounds entführt und tötet und mit seiner blinden Kollegin Reba schläft. Er bringt Reba aus Eifersucht in seine Gewalt. Im Wettlauf mit der Zeit kann Graham sie retten.",
+   "overview_en": "FBI Agent Will Graham, retired after catching notorious cannibal Hannibal Lecter, returns to duty to engage in a risky cat-and-mouse game with Lecter to capture a new killer.",
+   "original_language": "en",
+   "countries": [
+    "US"
+   ],
+   "directors": [
+    "Michael Mann"
+   ],
+   "tags": [],
+   "trailer_de": "https://www.youtube.com/watch?v=5zl6IxPJSVc",
+   "trailer_en": "https://www.youtube.com/watch?v=fywNBuzD2SU",
+   "ratings": {
+    "imdb": 7.2,
+    "metascore": 75,
+    "letterboxd": null
+   },
+   "showtimes": [
+    {
+     "cinema": "Cinedom",
+     "city": "Köln",
+     "datetime": "2027-02-02T20:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=9B391000023RFGKYDT"
+    },
+    {
+     "cinema": "Kinopolis Bad Godesberg",
+     "city": "Bonn",
+     "datetime": "2027-02-02T20:15:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/E3F85000023GNFNDWF"
+    }
+   ]
+  },
+  {
    "id": "tt13848364",
    "title_de": "We Are All Strangers",
    "title_original": "我们不是陌生人",
@@ -4812,20 +5098,6 @@
     "letterboxd": null
    },
    "showtimes": [
-    {
-     "cinema": "Bonner Kinemathek",
-     "city": "Bonn",
-     "datetime": "2026-12-28T19:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/bonner-kinemathek-brotfabrik/vorstellungen?showId=132200921"
-    },
-    {
-     "cinema": "Filmpalette",
-     "city": "Köln",
-     "datetime": "2026-12-28T20:15:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=1332363123&showId=3758212514&bgswitch=false&resize=false"
-    },
     {
      "cinema": "Bonner Kinemathek",
      "city": "Bonn",
@@ -5085,47 +5357,6 @@
    ]
   },
   {
-   "id": "tt0091474",
-   "title_de": "Blutmond",
-   "title_original": "Manhunter",
-   "year": 1986,
-   "release_date": "1986-08-15",
-   "runtime": 119,
-   "poster": "https://image.tmdb.org/t/p/w342/AcXYpbmUyI62mZyU057nSjzC2RV.jpg",
-   "genres": [
-    "Krimi",
-    "Horror",
-    "Thriller"
-   ],
-   "age_rating": 16,
-   "overview_de": "Zwei Familien werden bei Vollmond auf grässliche Weise ermordet. Das FBI zieht den demissionierten Profiler Graham hinzu, der fast selbst den Verstand verlor, als er Serienmörder Dr. Hannibal Lecter zur Strecke brachte. Graham nimmt mit Lecter Kontakt auf, der ihn hintergeht und seine Adresse an den Mörder weiter gibt. Graham rückt dem Killer näher, der den Journalisten Lounds entführt und tötet und mit seiner blinden Kollegin Reba schläft. Er bringt Reba aus Eifersucht in seine Gewalt. Im Wettlauf mit der Zeit kann Graham sie retten.",
-   "overview_en": "FBI Agent Will Graham, retired after catching notorious cannibal Hannibal Lecter, returns to duty to engage in a risky cat-and-mouse game with Lecter to capture a new killer.",
-   "original_language": "en",
-   "countries": [
-    "US"
-   ],
-   "directors": [
-    "Michael Mann"
-   ],
-   "tags": [],
-   "trailer_de": "https://www.youtube.com/watch?v=5zl6IxPJSVc",
-   "trailer_en": "https://www.youtube.com/watch?v=fywNBuzD2SU",
-   "ratings": {
-    "imdb": 7.2,
-    "metascore": 75,
-    "letterboxd": null
-   },
-   "showtimes": [
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2027-02-02T20:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=9B391000023RFGKYDT"
-    }
-   ]
-  },
-  {
    "id": "tt7526136",
    "title_de": "Eiserne Wildnis – Heart of the Beast",
    "title_original": "Heart of the Beast",
@@ -5196,34 +5427,6 @@
    },
    "showtimes": [
     {
-     "cinema": "Weisshaus Kino",
-     "city": "Köln",
-     "datetime": "2026-12-28T15:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132612471"
-    },
-    {
-     "cinema": "Rex Lichtspieltheater",
-     "city": "Bonn",
-     "datetime": "2026-12-28T15:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132659433"
-    },
-    {
-     "cinema": "Odeon",
-     "city": "Köln",
-     "datetime": "2026-12-28T17:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132621223"
-    },
-    {
-     "cinema": "Neue Filmbühne",
-     "city": "Bonn",
-     "datetime": "2026-12-28T18:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132663209"
-    },
-    {
      "cinema": "Cinenova",
      "city": "Köln",
      "datetime": "2026-12-29T13:00:00+01:00",
@@ -5287,6 +5490,20 @@
      "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799189"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-02T12:15:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823153"
+    },
+    {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-02T15:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819361"
+    },
+    {
      "cinema": "Odeon",
      "city": "Köln",
      "datetime": "2027-01-02T15:45:00+01:00",
@@ -5306,6 +5523,13 @@
      "datetime": "2027-01-03T11:30:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132001413"
+    },
+    {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-03T12:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836461"
     },
     {
      "cinema": "Odeon",
@@ -5329,6 +5553,20 @@
      "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798925"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-04T12:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823155"
+    },
+    {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-04T16:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819379"
+    },
+    {
      "cinema": "Odeon",
      "city": "Köln",
      "datetime": "2027-01-04T17:30:00+01:00",
@@ -5348,6 +5586,13 @@
      "datetime": "2027-01-05T19:15:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798943"
+    },
+    {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-06T13:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819395"
     },
     {
      "cinema": "Odeon",
@@ -5408,20 +5653,6 @@
    },
    "showtimes": [
     {
-     "cinema": "OFF Broadway",
-     "city": "Köln",
-     "datetime": "2026-12-28T19:30:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/off-broadway-kino-koeln/vorstellungen?showId=132612525"
-    },
-    {
-     "cinema": "Cinenova",
-     "city": "Köln",
-     "datetime": "2026-12-28T19:30:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132621983"
-    },
-    {
      "cinema": "Cinenova",
      "city": "Köln",
      "datetime": "2026-12-29T14:50:00+01:00",
@@ -5471,6 +5702,13 @@
      "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799199"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-01T19:30:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132838089"
+    },
+    {
      "cinema": "OFF Broadway",
      "city": "Köln",
      "datetime": "2027-01-02T16:00:00+01:00",
@@ -5506,6 +5744,20 @@
      "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799245"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-03T19:45:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823169"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-04T13:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823171"
+    },
+    {
      "cinema": "OFF Broadway",
      "city": "Köln",
      "datetime": "2027-01-04T16:00:00+01:00",
@@ -5539,6 +5791,13 @@
      "datetime": "2027-01-06T16:00:00+01:00",
      "language": "OmU",
      "booking_url": "https://www.kinoheld.de/kino/koeln/off-broadway-kino-koeln/vorstellungen?showId=132798995"
+    },
+    {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-06T19:30:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819401"
     },
     {
      "cinema": "Bonner Kinemathek",
@@ -5637,174 +5896,6 @@
     "letterboxd": null
    },
    "showtimes": [
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T13:10:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=7C491000023RFGKYDT"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T13:25:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=D9591000023RFGKYDT"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T13:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=3A591000023RFGKYDT"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T15:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/68195000023GNFNDWF"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-28T16:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484387"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T16:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/ECB85000023GNFNDWF"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T16:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=0F491000023RFGKYDT"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T16:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=9B491000023RFGKYDT"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T16:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=50591000023RFGKYDT"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T16:50:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=74591000023RFGKYDT"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-28T17:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484269"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T18:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/F9195000023GNFNDWF"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T18:15:00+01:00",
-     "language": "OV",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/E8195000023GNFNDWF"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-28T19:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484271"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T19:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/08195000023GNFNDWF"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T19:40:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=6F491000023RFGKYDT"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T20:10:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=FB491000023RFGKYDT"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T20:20:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=B0591000023RFGKYDT"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T20:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/FBB85000023GNFNDWF"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T20:50:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=3D491000023RFGKYDT"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T21:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/47195000023GNFNDWF"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T22:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/5A195000023GNFNDWF"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T22:15:00+01:00",
-     "language": "OV",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/49195000023GNFNDWF"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-28T22:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484273"
-    },
     {
      "cinema": "Cinedom",
      "city": "Köln",
@@ -6831,7 +6922,7 @@
      "cinema": "Kinopolis Bad Godesberg",
      "city": "Bonn",
      "datetime": "2027-01-04T18:30:00+01:00",
-     "language": "DE",
+     "language": "OV",
      "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/A4295000023GNFNDWF"
     },
     {
@@ -6901,7 +6992,7 @@
      "cinema": "Kinopolis Bad Godesberg",
      "city": "Bonn",
      "datetime": "2027-01-04T22:15:00+01:00",
-     "language": "DE",
+     "language": "OV",
      "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/05295000023GNFNDWF"
     },
     {
@@ -7355,6 +7446,13 @@
      "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=1332363123&showId=3758269904&bgswitch=false&resize=false"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-01T20:30:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132838077"
+    },
+    {
      "cinema": "Filmpalette",
      "city": "Köln",
      "datetime": "2027-01-02T14:15:00+01:00",
@@ -7381,6 +7479,13 @@
      "datetime": "2027-01-02T20:30:00+01:00",
      "language": "OmU",
      "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=1332363123&showId=3758269925&bgswitch=false&resize=false"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-02T21:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823113"
     },
     {
      "cinema": "Filmpalette",
@@ -7411,6 +7516,13 @@
      "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=1332363123&showId=3758269950&bgswitch=false&resize=false"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-03T20:40:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132838079"
+    },
+    {
      "cinema": "Bonner Kinemathek",
      "city": "Bonn",
      "datetime": "2027-01-04T19:30:00+01:00",
@@ -7432,11 +7544,25 @@
      "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=1332363123&showId=3758269962&bgswitch=false&resize=false"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-04T20:50:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823115"
+    },
+    {
      "cinema": "Bonner Kinemathek",
      "city": "Bonn",
      "datetime": "2027-01-05T17:00:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/bonn/bonner-kinemathek-brotfabrik/vorstellungen?showId=132399793"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-05T17:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823117"
     },
     {
      "cinema": "OFF Broadway",
@@ -7451,6 +7577,13 @@
      "datetime": "2027-01-05T20:30:00+01:00",
      "language": "OmU",
      "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=1332363123&showId=3758269974&bgswitch=false&resize=false"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-06T13:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823119"
     },
     {
      "cinema": "Bonner Kinemathek",
@@ -7472,6 +7605,13 @@
      "datetime": "2027-01-06T20:30:00+01:00",
      "language": "OmU",
      "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=1332363123&showId=3758269937&bgswitch=false&resize=false"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-06T21:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823121"
     },
     {
      "cinema": "Bonner Kinemathek",
@@ -7525,6 +7665,13 @@
     "letterboxd": null
    },
    "showtimes": [
+    {
+     "cinema": "Lichtspiele Kalk",
+     "city": "Köln",
+     "datetime": "2027-01-06T15:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132819561"
+    },
     {
      "cinema": "Bonner Kinemathek",
      "city": "Bonn",
@@ -8160,20 +8307,6 @@
     {
      "cinema": "Cinedom",
      "city": "Köln",
-     "datetime": "2026-12-28T13:50:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=FF491000023RFGKYDT"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T14:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/03195000023GNFNDWF"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
      "datetime": "2026-12-29T13:50:00+01:00",
      "language": "DE",
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=00591000023RFGKYDT"
@@ -8473,13 +8606,6 @@
     {
      "cinema": "Cinedom",
      "city": "Köln",
-     "datetime": "2026-12-28T20:20:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=18591000023RFGKYDT"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
      "datetime": "2026-12-29T20:20:00+01:00",
      "language": "DE",
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=28591000023RFGKYDT"
@@ -8589,13 +8715,6 @@
     "letterboxd": null
    },
    "showtimes": [
-    {
-     "cinema": "Bonner Kinemathek",
-     "city": "Bonn",
-     "datetime": "2026-12-28T15:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/bonner-kinemathek-brotfabrik/vorstellungen?showId=132200911"
-    },
     {
      "cinema": "Odeon",
      "city": "Köln",
@@ -8774,6 +8893,48 @@
    ]
   },
   {
+   "id": "tt41592057",
+   "title_de": "Everytime",
+   "title_original": "Everytime",
+   "year": 2026,
+   "release_date": "2026-08-06",
+   "runtime": 123,
+   "poster": "https://image.tmdb.org/t/p/w342/bOEoQxzC74eGMGbSq6xW7eLZjWn.jpg",
+   "genres": [
+    "Drama"
+   ],
+   "age_rating": 12,
+   "overview_de": "Das letzte Foto, das Jessie gemacht hat, zeigt die Sonne über Berlin. Sie hängt da, als wäre nichts geschehen. Aber Ella hat ihre Tochter verloren. Was ihr bleibt, ist Jessies kleine Schwester und die komplizierte Beziehung zu dem Jungen, dem alle die Schuld geben. Das merkwürdige Trio landet in einem Familienurlaub, den es so nie gab. Unter der flirrenden Sonne Teneriffas verweben sich Erinnerung und Gegenwart unauflöslich ineinander. Die Geister sind überall.",
+   "overview_en": "A tragedy brings a mother, daughter, and teenage boy together. Struggling with blame and forgiveness, the unlikely trio take a trip to Tenerife for a family holiday that never happened. Under the glow of the sun, past and present quietly start to overlap.",
+   "original_language": "de",
+   "countries": [
+    "AT",
+    "DE"
+   ],
+   "directors": [
+    "Sandra Wollner"
+   ],
+   "tags": [
+    "women_directed"
+   ],
+   "trailer_de": "https://www.youtube.com/watch?v=B4FsfG-TzEw",
+   "trailer_en": "https://www.youtube.com/watch?v=ujndmhBXFUE",
+   "ratings": {
+    "imdb": 6.3,
+    "metascore": 82,
+    "letterboxd": null
+   },
+   "showtimes": [
+    {
+     "cinema": "Lichtspiele Kalk",
+     "city": "Köln",
+     "datetime": "2027-01-04T21:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132819551"
+    }
+   ]
+  },
+  {
    "id": "tt21285562",
    "title_de": "Das Ende der Sterne",
    "title_original": "The Dog Stars",
@@ -8853,6 +9014,48 @@
      "datetime": "2027-06-10T19:30:00+02:00",
      "language": "DE",
      "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/63F85000023GNFNDWF"
+    }
+   ]
+  },
+  {
+   "id": "tt0337961",
+   "title_de": "In My Skin",
+   "title_original": "Dans ma peau",
+   "year": 2002,
+   "release_date": "2002-12-04",
+   "runtime": 93,
+   "poster": "https://image.tmdb.org/t/p/w342/mamCslZ1BSaYVwFrmx9OvSwzw3H.jpg",
+   "genres": [
+    "Drama",
+    "Horror"
+   ],
+   "age_rating": null,
+   "overview_de": "Esther ist eine erfolgreiche Geschäftsfrau und lebt in einer glücklichen Beziehung. Ihre Umwelt und sie selbst geraten allerdings außer Kontrolle, als Esther beginnt, ihren Körper immer wieder absichtlich zu verletzen und dabei Lust zu empfinden.",
+   "overview_en": "After a disfiguring leg injury, a young woman develops an unsettling secret relationship with her own body in which pain is pleasure, mutilation is love and hungers of the flesh have a mind of their own.",
+   "original_language": "fr",
+   "countries": [
+    "FR"
+   ],
+   "directors": [
+    "Marina de Van"
+   ],
+   "tags": [
+    "women_directed"
+   ],
+   "trailer_de": null,
+   "trailer_en": "https://www.youtube.com/watch?v=_HeWQUFCAYA",
+   "ratings": {
+    "imdb": 6.2,
+    "metascore": 68,
+    "letterboxd": null
+   },
+   "showtimes": [
+    {
+     "cinema": "Lichtspiele Kalk",
+     "city": "Köln",
+     "datetime": "2027-01-02T22:45:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132819535"
     }
    ]
   },
@@ -9069,13 +9272,6 @@
     {
      "cinema": "Filmpalette",
      "city": "Köln",
-     "datetime": "2026-12-28T16:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=1332363123&showId=3758212682&bgswitch=false&resize=false"
-    },
-    {
-     "cinema": "Filmpalette",
-     "city": "Köln",
      "datetime": "2026-12-29T16:30:00+01:00",
      "language": "DE",
      "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=1332363123&showId=3758212693&bgswitch=false&resize=false"
@@ -9208,6 +9404,46 @@
      "datetime": "2027-01-31T11:30:00+01:00",
      "language": "OmU",
      "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132582761"
+    }
+   ]
+  },
+  {
+   "id": "tt34735922",
+   "title_de": "Bloody Tennis",
+   "title_original": "Bloody Tennis",
+   "year": 2026,
+   "release_date": "2026-09-24",
+   "runtime": 95,
+   "poster": "https://image.tmdb.org/t/p/w342/jIXcigz7kpk0mhNpii95GlHTsPQ.jpg",
+   "genres": [
+    "Horror",
+    "Thriller"
+   ],
+   "age_rating": 18,
+   "overview_de": "Nachdem Sophie aus Detroit an einer elitären Tennisakademie aufgenommen wird, die tief im Süden Europas verborgen liegt, sieht sie sich nicht nur gnadenloser Konkurrenz in der Form fanatischer junger Spielerinnen gegenüber, sondern auch den zunehmend unheimlichen Einflüssen der Schule selbst. Als die Grenzen zwischen Ehrgeiz und Moral, Realität und Alptraum verschwimmen, wird Sophie langsam klar, dass der Weg zum Ruhm nur weiterführt, wenn sie bereit ist, einen Teil von sich selbst hinter sich zu lassen.",
+   "overview_en": "Sophie joins a prestigious tennis academy, where the brutality of competitive sports is taken to its extreme and only the hungriest survive.",
+   "original_language": "en",
+   "countries": [
+    "DE"
+   ],
+   "directors": [
+    "Nikias Chryssos"
+   ],
+   "tags": [],
+   "trailer_de": "https://www.youtube.com/watch?v=ok6yoDd-FKU",
+   "trailer_en": "https://www.youtube.com/watch?v=lM0zVd8CSR4",
+   "ratings": {
+    "imdb": 5.7,
+    "metascore": null,
+    "letterboxd": null
+   },
+   "showtimes": [
+    {
+     "cinema": "Lichtspiele Kalk",
+     "city": "Köln",
+     "datetime": "2027-01-06T22:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132819567"
     }
    ]
   },
@@ -9558,125 +9794,6 @@
     "letterboxd": null
    },
    "showtimes": [
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T13:40:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=7E491000023RFGKYDT"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-28T13:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484645"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T14:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/A9195000023GNFNDWF"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T15:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/73195000023GNFNDWF"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T16:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/A2F85000023GNFNDWF"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T16:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=BD491000023RFGKYDT"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T16:50:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=36591000023RFGKYDT"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-28T17:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484647"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T17:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=E4591000023RFGKYDT"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T17:30:00+01:00",
-     "language": "OV",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/56195000023GNFNDWF"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T19:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/DED85000023GNFNDWF"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T19:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=1E491000023RFGKYDT"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T20:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=78591000023RFGKYDT"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-28T20:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484649"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T20:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/BC195000023GNFNDWF"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T22:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/E4195000023GNFNDWF"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-28T23:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484651"
-    },
     {
      "cinema": "Cinedom",
      "city": "Köln",
@@ -10416,7 +10533,7 @@
      "cinema": "Kinopolis Bad Godesberg",
      "city": "Bonn",
      "datetime": "2027-01-04T17:30:00+01:00",
-     "language": "DE",
+     "language": "OV",
      "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/E0295000023GNFNDWF"
     },
     {
@@ -10458,7 +10575,7 @@
      "cinema": "Kinopolis Bad Godesberg",
      "city": "Bonn",
      "datetime": "2027-01-04T23:00:00+01:00",
-     "language": "DE",
+     "language": "OV",
      "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/31295000023GNFNDWF"
     },
     {
@@ -10737,34 +10854,6 @@
     "letterboxd": null
    },
    "showtimes": [
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-28T11:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484737"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-28T13:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484739"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T13:50:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=11591000023RFGKYDT"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T14:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/DB195000023GNFNDWF"
-    },
     {
      "cinema": "Woki",
      "city": "Bonn",
@@ -11070,41 +11159,6 @@
     {
      "cinema": "Woki",
      "city": "Bonn",
-     "datetime": "2026-12-28T11:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484361"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T13:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/B3195000023GNFNDWF"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T14:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=A3591000023RFGKYDT"
-    },
-    {
-     "cinema": "Weisshaus Kino",
-     "city": "Köln",
-     "datetime": "2026-12-28T14:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132612469"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T16:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/D6195000023GNFNDWF"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
      "datetime": "2026-12-29T11:45:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484363"
@@ -11343,23 +11397,30 @@
    ]
   },
   {
-   "id": "festtagsspaß mit peppa – das kinoerlebnis",
-   "title_de": "Festtagsspaß mit Peppa – Das Kinoerlebnis",
-   "title_original": "Festtagsspaß mit Peppa – Das Kinoerlebnis",
-   "year": null,
-   "release_date": null,
-   "runtime": null,
-   "poster": null,
-   "genres": [],
+   "id": "lustiges petterson & findus mitmachkino 2026",
+   "title_de": "Lustiges Pettersson und Findus Mitmachkino",
+   "title_original": "Lustiges Pettersson und Findus Mitmachkino",
+   "year": 2024,
+   "release_date": "2024-10-24",
+   "runtime": 60,
+   "poster": "https://image.tmdb.org/t/p/w342/8KVoMFjwKn1aNiCTsPAoiSny3mc.jpg",
+   "genres": [
+    "Animation",
+    "Familie"
+   ],
    "age_rating": null,
-   "overview_de": null,
-   "overview_en": null,
-   "original_language": null,
+   "overview_de": "Das interaktive Kino bietet fünf Abenteuer rund um Petterson und die Katze Findus, bei denen Kinder mitklatschen und tanzen können.",
+   "overview_en": "The interactive cinema offers five adventures about Petterson and the cat Findus, in which the children can clap and dance along.",
+   "original_language": "de",
    "countries": [],
-   "directors": [],
+   "directors": [
+    "Benjamin Lorenzo",
+    "Dirk Hampel",
+    "Mirko Dreiling"
+   ],
    "tags": [],
    "trailer_de": null,
-   "trailer_en": null,
+   "trailer_en": "https://www.youtube.com/watch?v=aQ4a-9b8Mkk",
    "ratings": {
     "imdb": null,
     "metascore": null,
@@ -11369,23 +11430,16 @@
     {
      "cinema": "Woki",
      "city": "Bonn",
-     "datetime": "2026-12-28T12:00:00+01:00",
+     "datetime": "2026-12-29T12:00:00+01:00",
      "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484555"
+     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484583"
     },
     {
      "cinema": "Woki",
      "city": "Bonn",
-     "datetime": "2027-01-02T12:00:00+01:00",
+     "datetime": "2027-01-05T12:00:00+01:00",
      "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484557"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2027-01-04T12:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484559"
+     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484585"
     }
    ]
   },
@@ -11427,34 +11481,6 @@
     "letterboxd": null
    },
    "showtimes": [
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T13:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=12591000023RFGKYDT"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-28T14:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484599"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T14:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/84195000023GNFNDWF"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T16:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/24195000023GNFNDWF"
-    },
     {
      "cinema": "Cinedom",
      "city": "Köln",
@@ -11661,53 +11687,6 @@
    ]
   },
   {
-   "id": "lustiges petterson & findus mitmachkino 2026",
-   "title_de": "Lustiges Pettersson und Findus Mitmachkino",
-   "title_original": "Lustiges Pettersson und Findus Mitmachkino",
-   "year": 2024,
-   "release_date": "2024-10-24",
-   "runtime": 60,
-   "poster": "https://image.tmdb.org/t/p/w342/8KVoMFjwKn1aNiCTsPAoiSny3mc.jpg",
-   "genres": [
-    "Animation",
-    "Familie"
-   ],
-   "age_rating": null,
-   "overview_de": "Das interaktive Kino bietet fünf Abenteuer rund um Petterson und die Katze Findus, bei denen Kinder mitklatschen und tanzen können.",
-   "overview_en": "The interactive cinema offers five adventures about Petterson and the cat Findus, in which the children can clap and dance along.",
-   "original_language": "de",
-   "countries": [],
-   "directors": [
-    "Benjamin Lorenzo",
-    "Dirk Hampel",
-    "Mirko Dreiling"
-   ],
-   "tags": [],
-   "trailer_de": null,
-   "trailer_en": "https://www.youtube.com/watch?v=aQ4a-9b8Mkk",
-   "ratings": {
-    "imdb": null,
-    "metascore": null,
-    "letterboxd": null
-   },
-   "showtimes": [
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2026-12-29T12:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484583"
-    },
-    {
-     "cinema": "Woki",
-     "city": "Bonn",
-     "datetime": "2027-01-05T12:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484585"
-    }
-   ]
-  },
-  {
    "id": "tt43632661",
    "title_de": "Der Regenbogenfisch",
    "title_original": "Der Regenbogenfisch",
@@ -11740,27 +11719,6 @@
     "letterboxd": null
    },
    "showtimes": [
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T13:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/A7195000023GNFNDWF"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T14:40:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=1B591000023RFGKYDT"
-    },
-    {
-     "cinema": "Odeon",
-     "city": "Köln",
-     "datetime": "2026-12-28T15:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132621217"
-    },
     {
      "cinema": "Kinopolis Bad Godesberg",
      "city": "Bonn",
@@ -11853,6 +11811,20 @@
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=E8691000023RFGKYDT"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-02T11:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823209"
+    },
+    {
+     "cinema": "Lichtspiele Kalk",
+     "city": "Köln",
+     "datetime": "2027-01-02T13:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132819529"
+    },
+    {
      "cinema": "Kinopolis Bad Godesberg",
      "city": "Bonn",
      "datetime": "2027-01-02T13:45:00+01:00",
@@ -11881,11 +11853,25 @@
      "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484415"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-03T11:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823211"
+    },
+    {
      "cinema": "Cinedom",
      "city": "Köln",
      "datetime": "2027-01-03T12:10:00+01:00",
      "language": "DE",
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=D8691000023RFGKYDT"
+    },
+    {
+     "cinema": "Lichtspiele Kalk",
+     "city": "Köln",
+     "datetime": "2027-01-03T13:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132819539"
     },
     {
      "cinema": "Odeon",
@@ -11907,6 +11893,13 @@
      "datetime": "2027-01-03T14:00:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/bonn/bonner-kinemathek-brotfabrik/vorstellungen?showId=132399781"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-04T12:15:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823213"
     },
     {
      "cinema": "Kinopolis Bad Godesberg",
@@ -11935,6 +11928,13 @@
      "datetime": "2027-01-05T13:45:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/48295000023GNFNDWF"
+    },
+    {
+     "cinema": "Lichtspiele Kalk",
+     "city": "Köln",
+     "datetime": "2027-01-05T14:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132819553"
     },
     {
      "cinema": "Cinedom",
@@ -11970,6 +11970,46 @@
      "datetime": "2027-01-31T12:00:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132608621"
+    }
+   ]
+  },
+  {
+   "id": "festtagsspaß mit peppa – das kinoerlebnis",
+   "title_de": "Festtagsspaß mit Peppa – Das Kinoerlebnis",
+   "title_original": "Festtagsspaß mit Peppa – Das Kinoerlebnis",
+   "year": null,
+   "release_date": null,
+   "runtime": null,
+   "poster": null,
+   "genres": [],
+   "age_rating": null,
+   "overview_de": null,
+   "overview_en": null,
+   "original_language": null,
+   "countries": [],
+   "directors": [],
+   "tags": [],
+   "trailer_de": null,
+   "trailer_en": null,
+   "ratings": {
+    "imdb": null,
+    "metascore": null,
+    "letterboxd": null
+   },
+   "showtimes": [
+    {
+     "cinema": "Woki",
+     "city": "Bonn",
+     "datetime": "2027-01-02T12:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484557"
+    },
+    {
+     "cinema": "Woki",
+     "city": "Bonn",
+     "datetime": "2027-01-04T12:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/woki/vorstellungen?showId=132484559"
     }
    ]
   },
@@ -12025,7 +12065,7 @@
    "genres": [
     "Drama"
    ],
-   "age_rating": null,
+   "age_rating": 6,
    "overview_de": "Fanny und Alex haben auf den ersten Blick wenig gemeinsam haben: sie, engagierte Klimaaktivistin aus einem Arbeiterhaushalt und er, ein wohlhabender Jurastudent. Und doch ist da diese Nähe und Anziehung. Sie werden ein Paar. Aber ihre politischen Unterschiede sorgen immer wieder für Streit. Ist Liebe genug, um miteinander glücklich zu werden?",
    "overview_en": null,
    "original_language": "de",
@@ -12202,34 +12242,6 @@
    },
    "showtimes": [
     {
-     "cinema": "Rex Lichtspieltheater",
-     "city": "Bonn",
-     "datetime": "2026-12-28T17:45:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132659435"
-    },
-    {
-     "cinema": "Cinenova",
-     "city": "Köln",
-     "datetime": "2026-12-28T17:50:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132621933"
-    },
-    {
-     "cinema": "Odeon",
-     "city": "Köln",
-     "datetime": "2026-12-28T18:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132621227"
-    },
-    {
-     "cinema": "Weisshaus Kino",
-     "city": "Köln",
-     "datetime": "2026-12-28T19:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132612477"
-    },
-    {
      "cinema": "Weisshaus Kino",
      "city": "Köln",
      "datetime": "2026-12-29T15:15:00+01:00",
@@ -12314,11 +12326,32 @@
      "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798901"
     },
     {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-01T17:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819355"
+    },
+    {
      "cinema": "Odeon",
      "city": "Köln",
      "datetime": "2027-01-01T18:30:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799197"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-02T14:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823105"
+    },
+    {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-02T17:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819363"
     },
     {
      "cinema": "Odeon",
@@ -12328,11 +12361,25 @@
      "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799217"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-03T12:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823107"
+    },
+    {
      "cinema": "Odeon",
      "city": "Köln",
      "datetime": "2027-01-03T14:00:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799235"
+    },
+    {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-03T16:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819373"
     },
     {
      "cinema": "Odeon",
@@ -12356,11 +12403,25 @@
      "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799271"
     },
     {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-04T18:15:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819381"
+    },
+    {
      "cinema": "Weisshaus Kino",
      "city": "Köln",
      "datetime": "2027-01-04T19:00:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798933"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-05T13:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823109"
     },
     {
      "cinema": "Weisshaus Kino",
@@ -12375,6 +12436,20 @@
      "datetime": "2027-01-05T17:45:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799291"
+    },
+    {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-05T18:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819389"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-06T13:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823111"
     },
     {
      "cinema": "Odeon",
@@ -12556,6 +12631,13 @@
      "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/80295000023GNFNDWF"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-01T16:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132838091"
+    },
+    {
      "cinema": "Odeon",
      "city": "Köln",
      "datetime": "2027-01-01T16:45:00+01:00",
@@ -12584,6 +12666,13 @@
      "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/DF195000023GNFNDWF"
     },
     {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-02T14:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819359"
+    },
+    {
      "cinema": "Odeon",
      "city": "Köln",
      "datetime": "2027-01-02T14:15:00+01:00",
@@ -12603,6 +12692,20 @@
      "datetime": "2027-01-02T14:30:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132486797"
+    },
+    {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-02T14:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836453"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-02T14:50:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823181"
     },
     {
      "cinema": "Kinopolis Bad Godesberg",
@@ -12631,6 +12734,13 @@
      "datetime": "2027-01-02T16:45:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798909"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-02T16:50:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823183"
     },
     {
      "cinema": "Cinedom",
@@ -12675,6 +12785,13 @@
      "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799237"
     },
     {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-03T14:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836463"
+    },
+    {
      "cinema": "Weisshaus Kino",
      "city": "Köln",
      "datetime": "2027-01-03T14:30:00+01:00",
@@ -12687,6 +12804,20 @@
      "datetime": "2027-01-03T14:30:00+01:00",
      "language": "DE",
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=53691000023RFGKYDT"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-03T14:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823185"
+    },
+    {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-03T15:15:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819371"
     },
     {
      "cinema": "Kinopolis Bad Godesberg",
@@ -12708,6 +12839,13 @@
      "datetime": "2027-01-03T16:00:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799243"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-03T16:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823187"
     },
     {
      "cinema": "Weisshaus Kino",
@@ -12745,11 +12883,32 @@
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=13691000023RFGKYDT"
     },
     {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-04T14:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819377"
+    },
+    {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-04T14:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836471"
+    },
+    {
      "cinema": "Weisshaus Kino",
      "city": "Köln",
      "datetime": "2027-01-04T14:30:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132486803"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-04T14:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823189"
     },
     {
      "cinema": "Kinopolis Bad Godesberg",
@@ -12771,6 +12930,13 @@
      "datetime": "2027-01-04T16:00:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799265"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-04T16:20:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823191"
     },
     {
      "cinema": "Weisshaus Kino",
@@ -12815,6 +12981,27 @@
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=23691000023RFGKYDT"
     },
     {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-05T14:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819385"
+    },
+    {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-05T14:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836479"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-05T14:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823193"
+    },
+    {
      "cinema": "Kinopolis Bad Godesberg",
      "city": "Bonn",
      "datetime": "2027-01-05T15:30:00+01:00",
@@ -12834,6 +13021,13 @@
      "datetime": "2027-01-05T16:00:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799287"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-05T16:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823195"
     },
     {
      "cinema": "Weisshaus Kino",
@@ -12871,11 +13065,32 @@
      "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132486807"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-06T14:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823197"
+    },
+    {
      "cinema": "Kinopolis Bad Godesberg",
      "city": "Bonn",
      "datetime": "2027-01-06T15:30:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/70295000023GNFNDWF"
+    },
+    {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-06T15:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836497"
+    },
+    {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-06T16:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819397"
     },
     {
      "cinema": "Kinopolis Bad Godesberg",
@@ -12890,6 +13105,13 @@
      "datetime": "2027-01-06T16:00:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799307"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-06T16:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823199"
     },
     {
      "cinema": "Weisshaus Kino",
@@ -12960,6 +13182,181 @@
      "datetime": "2027-01-31T14:30:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132608623"
+    }
+   ]
+  },
+  {
+   "id": "tt38799523",
+   "title_de": "Eurotrash",
+   "title_original": "Eurotrash",
+   "year": 2026,
+   "release_date": "2026-12-31",
+   "runtime": 100,
+   "poster": "https://image.tmdb.org/t/p/w342/as4CTLY1faXS1fbqHaQidzY6Jrc.jpg",
+   "genres": [
+    "Drama"
+   ],
+   "age_rating": 12,
+   "overview_de": "Der Schriftsteller Philipp erkennt, dass er und seine wohlhabende Familie die schlimmsten Menschen sind. Mit seiner todkranken und todbetrunkenen Mutter Helene bricht er zu einem Roadtrip durch die Schweiz auf, um das angehäufte Vermögen zu verschenken. Unterwegs treffen die beiden auf eine engelsgleiche Taxifahrerin und müssen ihre Plastiktüte voller Geld gegen habgierige Ganoven verteidigen. Am Ende findet Philipp, was er sich immer gewünscht hat: eine Mutter.  In ihrer neuen Regiearbeit nach dem gleichnamigen Roman von Christian Kracht erzählt Frauke Finsterwalder äußerst unterhaltsam von der Zärtlichkeit und Bosheit zwischen Mutter und Sohn. EUROTRASH ist eine schwindelerregende, kathartische Reise, die wir uns vielleicht alle mit unseren eigenen Eltern gewünscht hätten.",
+   "overview_en": "A writer sets off on a road trip through Switzerland with his drunk and terminally ill mother, after realizing his wealthy family members are the very worst kind of people.",
+   "original_language": "de",
+   "countries": [
+    "DE",
+    "CH"
+   ],
+   "directors": [
+    "Frauke Finsterwalder"
+   ],
+   "tags": [
+    "women_directed"
+   ],
+   "trailer_de": "https://www.youtube.com/watch?v=P7PNgmF5LgM",
+   "trailer_en": null,
+   "ratings": {
+    "imdb": null,
+    "metascore": null,
+    "letterboxd": null
+   },
+   "showtimes": [
+    {
+     "cinema": "Weisshaus Kino",
+     "city": "Köln",
+     "datetime": "2026-12-31T16:20:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798895"
+    },
+    {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2026-12-31T19:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132618753"
+    },
+    {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-01T18:15:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836447"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-01T18:20:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132838083"
+    },
+    {
+     "cinema": "Weisshaus Kino",
+     "city": "Köln",
+     "datetime": "2027-01-01T19:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798905"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-02T17:50:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823143"
+    },
+    {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-02T18:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836457"
+    },
+    {
+     "cinema": "Weisshaus Kino",
+     "city": "Köln",
+     "datetime": "2027-01-02T20:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798915"
+    },
+    {
+     "cinema": "Weisshaus Kino",
+     "city": "Köln",
+     "datetime": "2027-01-03T16:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798919"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-03T17:40:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823145"
+    },
+    {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-03T20:15:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836469"
+    },
+    {
+     "cinema": "Weisshaus Kino",
+     "city": "Köln",
+     "datetime": "2027-01-04T15:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798927"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-04T18:40:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823147"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-05T13:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823215"
+    },
+    {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-05T16:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836481"
+    },
+    {
+     "cinema": "Weisshaus Kino",
+     "city": "Köln",
+     "datetime": "2027-01-05T18:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798941"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-05T18:20:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823149"
+    },
+    {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-06T17:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819399"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-06T18:50:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823151"
+    },
+    {
+     "cinema": "Weisshaus Kino",
+     "city": "Köln",
+     "datetime": "2027-01-06T20:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798955"
     }
    ]
   },
@@ -13056,6 +13453,45 @@
    ]
   },
   {
+   "id": "tt39124405",
+   "title_de": "Im Licht der Sandbank",
+   "title_original": "Im Licht der Sandbank",
+   "year": 2027,
+   "release_date": "2027-01-21",
+   "runtime": 75,
+   "poster": "https://image.tmdb.org/t/p/w342/xqT6kL15oWkkGgT9lsHFFt0w3iK.jpg",
+   "genres": [
+    "Dokumentarfilm"
+   ],
+   "age_rating": null,
+   "overview_de": "Als Vogelwart verbringt Kilian sieben Monate alleine auf Scharhörn, einer Düneninsel in der Helgoländer Bucht. Seine Aufgaben bestehen aus Vogelzählung, Observierung und dem Sammeln von Treibgut. Das Gespür für die sich stets verändernde Landschaft mit ihren Vogelschwärmen am Himmel und dem extrem wechselnden Wetter liegt ebenso in den Bildern wie im ungekünstelten Soundtrack aus Wind, Regen und Vogelrufen. Kontakte nach außen sind rar, aber umso deutlicher wirkt das Eindringen der Außenwelt. In der melancholischen Grundstimmung liegt sowohl ein Echo der Einsamkeit als auch die Ahnung, dass die Existenz dieses Ortes ohne eigenes Zutun zutiefst bedroht ist. So entsteht in der genauen Beobachtung eine essayistische Erzählung über Klimawandel, Militarisierung und den Wert der Vielfalt.",
+   "overview_en": "As a bird warden, Kilian spends seven months alone on a barrier island in the Heligoland Bight. His tasks are simple: monitoring wildlife and collecting flotsam. The rich birdlife, extreme weather and ever-changing landscape are conveyed both through imagery and a soundtrack of wind, rain and birdsong. Contact with others is rare, but the intrusion of the outside world is all the more striking. The film’s melancholic atmosphere echoes both solitude and a sense that this fragile sanctuary is deeply at risk. Beyond its precise observations, an essay on climate change and militarisation emerges.",
+   "original_language": "de",
+   "countries": [
+    "DE"
+   ],
+   "directors": [
+    "Kilian Helmbrecht"
+   ],
+   "tags": [],
+   "trailer_de": null,
+   "trailer_en": null,
+   "ratings": {
+    "imdb": null,
+    "metascore": null,
+    "letterboxd": null
+   },
+   "showtimes": [
+    {
+     "cinema": "Rex Lichtspieltheater",
+     "city": "Bonn",
+     "datetime": "2027-01-23T14:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/rex-lichtspieltheater-bonn/vorstellungen?showId=132819523"
+    }
+   ]
+  },
+  {
    "id": "tt33985496",
    "title_de": "I Am Martin Parr",
    "title_original": "I Am Martin Parr",
@@ -13117,111 +13553,6 @@
    ]
   },
   {
-   "id": "tt36980182",
-   "title_de": "Der Festländer",
-   "title_original": "The Incomer",
-   "year": 2026,
-   "release_date": "2026-09-04",
-   "runtime": 102,
-   "poster": "https://image.tmdb.org/t/p/w342/GtMzqttY4jn1x5rnHt7saLWKJC.jpg",
-   "genres": [
-    "Komödie",
-    "Drama"
-   ],
-   "age_rating": 12,
-   "overview_de": "Auf einer der Orkney-Inseln schlagen sich die Geschwister Isla und Sandy mit der Jagd auf Seevögel, dem Weitererzählen der Geschichten ihrer Vorfahren und der Verteidigung der Insel gegen die gefürchteten „Festländer“ durch. Ihre Welt wird durch die Ankunft eines unbeholfenen Gemeindemitarbeiters auf den Kopf gestellt, der gekommen ist, um sie aus ihrer Heimat zu vertreiben.",
-   "overview_en": "On an Orkney isle, siblings Isla and Sandy survive by hunting seabirds, retelling the stories of their ancestors, and defending the isle from dreaded \"Incomers\". Their world is upended with the arrival of an awkward council worker who has come to uproot them from their homeland.",
-   "original_language": "en",
-   "countries": [
-    "GB",
-    "US",
-    "IE"
-   ],
-   "directors": [
-    "Louis Paxton"
-   ],
-   "tags": [],
-   "trailer_de": "https://www.youtube.com/watch?v=1PWP-8UNze4",
-   "trailer_en": "https://www.youtube.com/watch?v=0gXMYWbppNM",
-   "ratings": {
-    "imdb": null,
-    "metascore": null,
-    "letterboxd": null
-   },
-   "showtimes": [
-    {
-     "cinema": "Neue Filmbühne",
-     "city": "Bonn",
-     "datetime": "2026-12-28T13:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132663205"
-    },
-    {
-     "cinema": "Odeon",
-     "city": "Köln",
-     "datetime": "2026-12-28T20:30:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132621233"
-    },
-    {
-     "cinema": "Odeon",
-     "city": "Köln",
-     "datetime": "2026-12-29T20:30:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132621251"
-    },
-    {
-     "cinema": "Odeon",
-     "city": "Köln",
-     "datetime": "2026-12-30T18:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132621263"
-    },
-    {
-     "cinema": "Odeon",
-     "city": "Köln",
-     "datetime": "2027-01-01T20:00:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799201"
-    },
-    {
-     "cinema": "Odeon",
-     "city": "Köln",
-     "datetime": "2027-01-02T20:15:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799223"
-    },
-    {
-     "cinema": "Odeon",
-     "city": "Köln",
-     "datetime": "2027-01-03T15:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799239"
-    },
-    {
-     "cinema": "Odeon",
-     "city": "Köln",
-     "datetime": "2027-01-04T20:15:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799277"
-    },
-    {
-     "cinema": "Odeon",
-     "city": "Köln",
-     "datetime": "2027-01-05T18:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799293"
-    },
-    {
-     "cinema": "Odeon",
-     "city": "Köln",
-     "datetime": "2027-01-06T18:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799315"
-    }
-   ]
-  },
-  {
    "id": "tt36842933",
    "title_de": "Nur geträumt",
    "title_original": "Juste une illusion",
@@ -13253,55 +13584,6 @@
     "letterboxd": null
    },
    "showtimes": [
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T14:20:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=CC591000023RFGKYDT"
-    },
-    {
-     "cinema": "Cinenova",
-     "city": "Köln",
-     "datetime": "2026-12-28T15:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132622007"
-    },
-    {
-     "cinema": "Neue Filmbühne",
-     "city": "Bonn",
-     "datetime": "2026-12-28T15:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132663207"
-    },
-    {
-     "cinema": "Odeon",
-     "city": "Köln",
-     "datetime": "2026-12-28T16:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132621219"
-    },
-    {
-     "cinema": "Kölner Filmhaus",
-     "city": "Köln",
-     "datetime": "2026-12-28T18:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2434537641&showId=3736564821&bgswitch=false&resize=false"
-    },
-    {
-     "cinema": "Weisshaus Kino",
-     "city": "Köln",
-     "datetime": "2026-12-28T20:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132612479"
-    },
-    {
-     "cinema": "Odeon",
-     "city": "Köln",
-     "datetime": "2026-12-28T20:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132621231"
-    },
     {
      "cinema": "Cinedom",
      "city": "Köln",
@@ -13429,6 +13711,13 @@
      "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798903"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-02T11:40:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823203"
+    },
+    {
      "cinema": "Weisshaus Kino",
      "city": "Köln",
      "datetime": "2027-01-02T15:00:00+01:00",
@@ -13448,6 +13737,13 @@
      "datetime": "2027-01-02T20:30:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799225"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-03T12:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823205"
     },
     {
      "cinema": "Kölner Filmhaus",
@@ -13483,6 +13779,13 @@
      "datetime": "2027-01-04T15:00:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799261"
+    },
+    {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-04T18:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836475"
     },
     {
      "cinema": "Kölner Filmhaus",
@@ -13541,11 +13844,25 @@
      "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799311"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-06T16:15:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823207"
+    },
+    {
      "cinema": "Kölner Filmhaus",
      "city": "Köln",
      "datetime": "2027-01-06T16:15:00+01:00",
      "language": "DE",
      "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2434537641&showId=3754791411&bgswitch=false&resize=false"
+    },
+    {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-06T17:15:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836499"
     },
     {
      "cinema": "Bonner Kinemathek",
@@ -13589,34 +13906,6 @@
     "letterboxd": null
    },
    "showtimes": [
-    {
-     "cinema": "Cinenova",
-     "city": "Köln",
-     "datetime": "2026-12-28T13:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132622023"
-    },
-    {
-     "cinema": "OFF Broadway",
-     "city": "Köln",
-     "datetime": "2026-12-28T16:20:00+01:00",
-     "language": "OV",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/off-broadway-kino-koeln/vorstellungen?showId=132612521"
-    },
-    {
-     "cinema": "Odeon",
-     "city": "Köln",
-     "datetime": "2026-12-28T18:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132621225"
-    },
-    {
-     "cinema": "Filmpalette",
-     "city": "Köln",
-     "datetime": "2026-12-28T19:00:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=1332363123&showId=3758222254&bgswitch=false&resize=false"
-    },
     {
      "cinema": "Cinenova",
      "city": "Köln",
@@ -13681,6 +13970,13 @@
      "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799203"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-02T15:15:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823219"
+    },
+    {
      "cinema": "Odeon",
      "city": "Köln",
      "datetime": "2027-01-02T18:00:00+01:00",
@@ -13693,6 +13989,13 @@
      "datetime": "2027-01-02T18:00:00+01:00",
      "language": "OmU",
      "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=1332363123&showId=3758234062&bgswitch=false&resize=false"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-03T15:20:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823221"
     },
     {
      "cinema": "OFF Broadway",
@@ -13737,6 +14040,13 @@
      "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=1332363123&showId=3758234040&bgswitch=false&resize=false"
     },
     {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-04T20:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823223"
+    },
+    {
      "cinema": "Odeon",
      "city": "Köln",
      "datetime": "2027-01-05T15:00:00+01:00",
@@ -13749,6 +14059,20 @@
      "datetime": "2027-01-05T19:15:00+01:00",
      "language": "OmU",
      "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=1332363123&showId=3758234029&bgswitch=false&resize=false"
+    },
+    {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-05T20:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836489"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-05T21:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823225"
     },
     {
      "cinema": "OFF Broadway",
@@ -13795,31 +14119,29 @@
    ]
   },
   {
-   "id": "tt38799523",
-   "title_de": "Eurotrash",
-   "title_original": "Eurotrash",
+   "id": "tt39119853",
+   "title_de": "Kochschule Schwarz",
+   "title_original": "Kochschule Schwarz",
    "year": 2026,
-   "release_date": "2026-12-31",
-   "runtime": 100,
-   "poster": "https://image.tmdb.org/t/p/w342/as4CTLY1faXS1fbqHaQidzY6Jrc.jpg",
+   "release_date": "2026-12-24",
+   "runtime": 105,
+   "poster": "https://image.tmdb.org/t/p/w342/xyFfRXhrl8zP7j22OMWKwakuoXI.jpg",
    "genres": [
     "Drama"
    ],
    "age_rating": 12,
-   "overview_de": "Der Schriftsteller Philipp erkennt, dass er und seine wohlhabende Familie die schlimmsten Menschen sind. Mit seiner todkranken und todbetrunkenen Mutter Helene bricht er zu einem Roadtrip durch die Schweiz auf, um das angehäufte Vermögen zu verschenken. Unterwegs treffen die beiden auf eine engelsgleiche Taxifahrerin und müssen ihre Plastiktüte voller Geld gegen habgierige Ganoven verteidigen. Am Ende findet Philipp, was er sich immer gewünscht hat: eine Mutter.  In ihrer neuen Regiearbeit nach dem gleichnamigen Roman von Christian Kracht erzählt Frauke Finsterwalder äußerst unterhaltsam von der Zärtlichkeit und Bosheit zwischen Mutter und Sohn. EUROTRASH ist eine schwindelerregende, kathartische Reise, die wir uns vielleicht alle mit unseren eigenen Eltern gewünscht hätten.",
-   "overview_en": "A writer sets off on a road trip through Switzerland with his drunk and terminally ill mother, after realizing his wealthy family members are the very worst kind of people.",
+   "overview_de": "Drama über einen arischen Anwalt und einen jüdischen Koch, die kurz vor dem Ausbruch des Zweiten Weltkriegs eine Kochschule für Juden in München gegründet haben",
+   "overview_en": "Munich, 1938: After his traditional Jewish restaurant was destroyed by the Nazis during Kristallnacht, restaurateur Richard Schwarz and charismatic jack-of-all-trades Edgar Enders hatch a daring plan. They open a sophisticated Jewish cooking school.",
    "original_language": "de",
    "countries": [
     "DE",
-    "CH"
+    "AT"
    ],
    "directors": [
-    "Frauke Finsterwalder"
+    "Dani Levy"
    ],
-   "tags": [
-    "women_directed"
-   ],
-   "trailer_de": "https://www.youtube.com/watch?v=P7PNgmF5LgM",
+   "tags": [],
+   "trailer_de": "https://www.youtube.com/watch?v=MMK9xocmri8",
    "trailer_en": null,
    "ratings": {
     "imdb": null,
@@ -13828,60 +14150,214 @@
    },
    "showtimes": [
     {
-     "cinema": "Weisshaus Kino",
+     "cinema": "Cinenova",
      "city": "Köln",
-     "datetime": "2026-12-31T16:20:00+01:00",
+     "datetime": "2026-12-29T14:30:00+01:00",
      "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798895"
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132622017"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2026-12-29T20:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132621977"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2026-12-30T15:50:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132621979"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2026-12-30T20:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132621981"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-01T17:20:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132838087"
     },
     {
      "cinema": "Neue Filmbühne",
      "city": "Bonn",
-     "datetime": "2026-12-31T19:30:00+01:00",
+     "datetime": "2027-01-01T20:15:00+01:00",
      "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132618753"
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836449"
     },
     {
-     "cinema": "Weisshaus Kino",
+     "cinema": "Cinenova",
      "city": "Köln",
-     "datetime": "2027-01-01T19:30:00+01:00",
+     "datetime": "2027-01-02T13:15:00+01:00",
      "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798905"
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823157"
     },
     {
-     "cinema": "Weisshaus Kino",
+     "cinema": "Cinenova",
      "city": "Köln",
-     "datetime": "2027-01-02T20:00:00+01:00",
+     "datetime": "2027-01-02T18:50:00+01:00",
      "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798915"
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823159"
     },
     {
-     "cinema": "Weisshaus Kino",
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-02T20:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836459"
+    },
+    {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-03T18:15:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836467"
+    },
+    {
+     "cinema": "Cinenova",
      "city": "Köln",
-     "datetime": "2027-01-03T16:30:00+01:00",
+     "datetime": "2027-01-03T18:30:00+01:00",
      "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798919"
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823161"
     },
     {
-     "cinema": "Weisshaus Kino",
+     "cinema": "Cinenova",
      "city": "Köln",
-     "datetime": "2027-01-04T15:00:00+01:00",
+     "datetime": "2027-01-04T18:20:00+01:00",
      "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798927"
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823163"
     },
     {
-     "cinema": "Weisshaus Kino",
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-04T20:15:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836477"
+    },
+    {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-05T18:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836483"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-05T18:50:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823165"
+    },
+    {
+     "cinema": "Cinenova",
+     "city": "Köln",
+     "datetime": "2027-01-06T18:20:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823167"
+    }
+   ]
+  },
+  {
+   "id": "tt36980182",
+   "title_de": "Der Festländer",
+   "title_original": "The Incomer",
+   "year": 2026,
+   "release_date": "2026-09-04",
+   "runtime": 102,
+   "poster": "https://image.tmdb.org/t/p/w342/GtMzqttY4jn1x5rnHt7saLWKJC.jpg",
+   "genres": [
+    "Komödie",
+    "Drama"
+   ],
+   "age_rating": 12,
+   "overview_de": "Auf einer der Orkney-Inseln schlagen sich die Geschwister Isla und Sandy mit der Jagd auf Seevögel, dem Weitererzählen der Geschichten ihrer Vorfahren und der Verteidigung der Insel gegen die gefürchteten „Festländer“ durch. Ihre Welt wird durch die Ankunft eines unbeholfenen Gemeindemitarbeiters auf den Kopf gestellt, der gekommen ist, um sie aus ihrer Heimat zu vertreiben.",
+   "overview_en": "On an Orkney isle, siblings Isla and Sandy survive by hunting seabirds, retelling the stories of their ancestors, and defending the isle from dreaded \"Incomers\". Their world is upended with the arrival of an awkward council worker who has come to uproot them from their homeland.",
+   "original_language": "en",
+   "countries": [
+    "GB",
+    "US",
+    "IE"
+   ],
+   "directors": [
+    "Louis Paxton"
+   ],
+   "tags": [],
+   "trailer_de": "https://www.youtube.com/watch?v=1PWP-8UNze4",
+   "trailer_en": "https://www.youtube.com/watch?v=0gXMYWbppNM",
+   "ratings": {
+    "imdb": null,
+    "metascore": null,
+    "letterboxd": null
+   },
+   "showtimes": [
+    {
+     "cinema": "Odeon",
+     "city": "Köln",
+     "datetime": "2026-12-29T20:30:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132621251"
+    },
+    {
+     "cinema": "Odeon",
+     "city": "Köln",
+     "datetime": "2026-12-30T18:30:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132621263"
+    },
+    {
+     "cinema": "Odeon",
+     "city": "Köln",
+     "datetime": "2027-01-01T20:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799201"
+    },
+    {
+     "cinema": "Odeon",
+     "city": "Köln",
+     "datetime": "2027-01-02T20:15:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799223"
+    },
+    {
+     "cinema": "Odeon",
+     "city": "Köln",
+     "datetime": "2027-01-03T15:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799239"
+    },
+    {
+     "cinema": "Neue Filmbühne",
+     "city": "Bonn",
+     "datetime": "2027-01-04T16:00:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/bonn/neue-filmbuehne-bonn/vorstellungen?showId=132836473"
+    },
+    {
+     "cinema": "Odeon",
+     "city": "Köln",
+     "datetime": "2027-01-04T20:15:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799277"
+    },
+    {
+     "cinema": "Odeon",
      "city": "Köln",
      "datetime": "2027-01-05T18:00:00+01:00",
      "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798941"
+     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799293"
     },
     {
-     "cinema": "Weisshaus Kino",
+     "cinema": "Odeon",
      "city": "Köln",
-     "datetime": "2027-01-06T20:00:00+01:00",
+     "datetime": "2027-01-06T18:00:00+01:00",
      "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798955"
+     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799315"
     }
    ]
   },
@@ -13920,34 +14396,6 @@
     "letterboxd": null
    },
    "showtimes": [
-    {
-     "cinema": "Cinenova",
-     "city": "Köln",
-     "datetime": "2026-12-28T12:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132621925"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T13:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/75195000023GNFNDWF"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T14:10:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=09591000023RFGKYDT"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T15:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/D5195000023GNFNDWF"
-    },
     {
      "cinema": "Cinenova",
      "city": "Köln",
@@ -14056,6 +14504,39 @@
    ]
   },
   {
+   "id": "bts world tour 'arirang' in jakarta: live viewing",
+   "title_de": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
+   "title_original": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
+   "year": null,
+   "release_date": null,
+   "runtime": null,
+   "poster": null,
+   "genres": [],
+   "age_rating": null,
+   "overview_de": null,
+   "overview_en": null,
+   "original_language": null,
+   "countries": [],
+   "directors": [],
+   "tags": [],
+   "trailer_de": null,
+   "trailer_en": null,
+   "ratings": {
+    "imdb": null,
+    "metascore": null,
+    "letterboxd": null
+   },
+   "showtimes": [
+    {
+     "cinema": "Kinopolis Bad Godesberg",
+     "city": "Bonn",
+     "datetime": "2026-12-29T12:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/D6A85000023GNFNDWF"
+    }
+   ]
+  },
+  {
    "id": "tt34966140",
    "title_de": "Meine Frau, unsere Schwiegertochter und ich",
    "title_original": "Focker In-Law",
@@ -14086,20 +14567,6 @@
     "letterboxd": null
    },
    "showtimes": [
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T16:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=8B591000023RFGKYDT"
-    },
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-28T17:00:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/2D195000023GNFNDWF"
-    },
     {
      "cinema": "Cinedom",
      "city": "Köln",
@@ -14218,39 +14685,6 @@
      "datetime": "2027-01-06T17:00:00+01:00",
      "language": "DE",
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=AA691000023RFGKYDT"
-    }
-   ]
-  },
-  {
-   "id": "bts world tour 'arirang' in jakarta: live viewing",
-   "title_de": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
-   "title_original": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
-   "year": null,
-   "release_date": null,
-   "runtime": null,
-   "poster": null,
-   "genres": [],
-   "age_rating": null,
-   "overview_de": null,
-   "overview_en": null,
-   "original_language": null,
-   "countries": [],
-   "directors": [],
-   "tags": [],
-   "trailer_de": null,
-   "trailer_en": null,
-   "ratings": {
-    "imdb": null,
-    "metascore": null,
-    "letterboxd": null
-   },
-   "showtimes": [
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2026-12-29T12:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/bonn/kinopolis/vorstellungen?showId=132780309"
     }
    ]
   },
@@ -14399,13 +14833,6 @@
    },
    "showtimes": [
     {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T20:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=79591000023RFGKYDT"
-    },
-    {
      "cinema": "Kinopolis Bad Godesberg",
      "city": "Bonn",
      "datetime": "2026-12-29T19:45:00+01:00",
@@ -14506,22 +14933,20 @@
    ]
   },
   {
-   "id": "sneak over",
-   "title_de": "Sneak Over",
-   "title_original": "Sneak Over",
-   "year": 2023,
-   "release_date": "2023-11-02",
-   "runtime": 8,
-   "poster": "https://image.tmdb.org/t/p/w342/mff6t6ZGuMrl95mZG2bjv8611Qq.jpg",
+   "id": "sneak preview ansbach",
+   "title_de": "Sneak Preview Ansbach",
+   "title_original": "Sneak Preview Ansbach",
+   "year": null,
+   "release_date": null,
+   "runtime": null,
+   "poster": null,
    "genres": [],
    "age_rating": null,
    "overview_de": null,
-   "overview_en": "Brian tries to coerce Anna into sneaking over.",
-   "original_language": "en",
+   "overview_en": null,
+   "original_language": null,
    "countries": [],
-   "directors": [
-    "Brandon Carraway"
-   ],
+   "directors": [],
    "tags": [],
    "trailer_de": null,
    "trailer_en": null,
@@ -14537,6 +14962,13 @@
      "datetime": "2026-12-29T20:30:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/8A195000023GNFNDWF"
+    },
+    {
+     "cinema": "Cinedom",
+     "city": "Köln",
+     "datetime": "2027-01-04T19:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=A1691000023RFGKYDT"
     },
     {
      "cinema": "Kinopolis Bad Godesberg",
@@ -14671,7 +15103,7 @@
      "cinema": "Kinopolis Bad Godesberg",
      "city": "Bonn",
      "datetime": "2027-01-04T19:15:00+01:00",
-     "language": "DE",
+     "language": "OmU",
      "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/BE195000023GNFNDWF"
     }
    ]
@@ -15277,39 +15709,6 @@
    ]
   },
   {
-   "id": "manhunter - roter drache / final cut",
-   "title_de": "Manhunter - Roter Drache / Final Cut",
-   "title_original": "Manhunter - Roter Drache / Final Cut",
-   "year": null,
-   "release_date": null,
-   "runtime": null,
-   "poster": null,
-   "genres": [],
-   "age_rating": null,
-   "overview_de": null,
-   "overview_en": null,
-   "original_language": null,
-   "countries": [],
-   "directors": [],
-   "tags": [],
-   "trailer_de": null,
-   "trailer_en": null,
-   "ratings": {
-    "imdb": null,
-    "metascore": null,
-    "letterboxd": null
-   },
-   "showtimes": [
-    {
-     "cinema": "Kinopolis Bad Godesberg",
-     "city": "Bonn",
-     "datetime": "2027-02-02T20:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinopolis.de/bn/programm/vorstellung/E3F85000023GNFNDWF"
-    }
-   ]
-  },
-  {
    "id": "iconic movie",
    "title_de": "Iconic Movie",
    "title_original": "Iconic Movie",
@@ -15716,53 +16115,6 @@
    ]
   },
   {
-   "id": "vaterland zu gast hauptdarsteller hanns zischler",
-   "title_de": "Vaterland zu Gast Hauptdarsteller Hanns Zischler",
-   "title_original": "Vaterland zu Gast Hauptdarsteller Hanns Zischler",
-   "year": null,
-   "release_date": null,
-   "runtime": null,
-   "poster": null,
-   "genres": [],
-   "age_rating": null,
-   "overview_de": null,
-   "overview_en": null,
-   "original_language": null,
-   "countries": [],
-   "directors": [],
-   "tags": [],
-   "trailer_de": null,
-   "trailer_en": null,
-   "ratings": {
-    "imdb": null,
-    "metascore": null,
-    "letterboxd": null
-   },
-   "showtimes": [
-    {
-     "cinema": "Odeon",
-     "city": "Köln",
-     "datetime": "2026-12-28T16:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132621221"
-    },
-    {
-     "cinema": "Odeon",
-     "city": "Köln",
-     "datetime": "2027-01-03T11:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799227"
-    },
-    {
-     "cinema": "Odeon",
-     "city": "Köln",
-     "datetime": "2027-01-06T16:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799309"
-    }
-   ]
-  },
-  {
    "id": "helene weigel - revolutionärin im rampenlicht",
    "title_de": "Helene Weigel - Revolutionärin im Rampenlicht",
    "title_original": "Helene Weigel - Revolutionärin im Rampenlicht",
@@ -15810,14 +16162,14 @@
    "year": 2026,
    "release_date": "2026-12-10",
    "runtime": 105,
-   "poster": "https://image.tmdb.org/t/p/w342/p5MV8P0uswiJCi6v8OCDkMsm1mu.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/hh3KpMuNnEKggvLdZaNqgFdDWig.jpg",
    "genres": [
     "Musik",
     "Komödie",
     "Drama"
    ],
-   "age_rating": 16,
-   "overview_de": "Als Mona Friedman eine kleine Nebenrolle an einem kleinen Laientheater erhält, wandelt sie sich von einer schüchternen, unauffälligen Hausfrau zu einer fanatischen Method-Schauspielerin, die zu allem bereit ist, um die künstlerische Integrität ihrer kleinen Rolle zu wahren – selbst wenn das bedeutet, einen Kleinkrieg gegen den herrischen Regisseur des Stücks zu führen.",
+   "age_rating": 6,
+   "overview_de": "Als die schüchterne Hausfrau Mona  den Aushang einer Laientheatergruppe entdeckt, nimmt sie all ihren Mut zusammen, um am Vorsprechen teilzunehmen. Zu ihrer Überraschung bekommt sie die Rolle tatsächlich. Doch der exzentrische Regisseur Jerry  lässt schon die Proben zur Tortur werden und weckt damit nicht nur ihr schauspielerisches Talent, sondern auch einen Ehrgeiz, der bald jedes Maß an Vernunft sprengt. Aus einer winzigen Nebenrolle wird für Mona die Rolle ihres Lebens. Und aus der unscheinbaren Frau eine kompromisslose Schauspielerin, die für die Kunst zu allem bereit ist. Selbst wenn sie dafür ihrem Regisseur die Stirn bieten muss.",
    "overview_en": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
    "original_language": "en",
    "countries": [
@@ -15876,6 +16228,46 @@
      "datetime": "2027-01-24T11:30:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132582759"
+    }
+   ]
+  },
+  {
+   "id": "vaterland zu gast hauptdarsteller hanns zischler",
+   "title_de": "Vaterland zu Gast Hauptdarsteller Hanns Zischler",
+   "title_original": "Vaterland zu Gast Hauptdarsteller Hanns Zischler",
+   "year": null,
+   "release_date": null,
+   "runtime": null,
+   "poster": null,
+   "genres": [],
+   "age_rating": null,
+   "overview_de": null,
+   "overview_en": null,
+   "original_language": null,
+   "countries": [],
+   "directors": [],
+   "tags": [],
+   "trailer_de": null,
+   "trailer_en": null,
+   "ratings": {
+    "imdb": null,
+    "metascore": null,
+    "letterboxd": null
+   },
+   "showtimes": [
+    {
+     "cinema": "Odeon",
+     "city": "Köln",
+     "datetime": "2027-01-03T11:45:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799227"
+    },
+    {
+     "cinema": "Odeon",
+     "city": "Köln",
+     "datetime": "2027-01-06T16:15:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/odeon-lichtspieltheater-koeln/vorstellungen?showId=132799309"
     }
    ]
   },
@@ -15946,45 +16338,6 @@
    ]
   },
   {
-   "id": "tt30135006",
-   "title_de": "2m² - Wo ist dein Platz für die Ewigkeit",
-   "title_original": "2m²",
-   "year": 2026,
-   "release_date": "2026-12-03",
-   "runtime": 83,
-   "poster": "https://image.tmdb.org/t/p/w342/yyTHtokSMFM19RFTWly6x7nZmu2.jpg",
-   "genres": [
-    "Dokumentarfilm"
-   ],
-   "age_rating": 6,
-   "overview_de": "Tayfun, ein Bestatter für die belgisch-türkische Gemeinschaft, muss Familien dabei helfen, zu entscheiden, wo ihre Angehörigen beigesetzt werden sollen. Mit seinem ironischen Humor und seinen alltäglichen Verhandlungen zeigt „2 m²“ die Mischung aus Zugehörigkeit, Bürokratie und kleinen...",
-   "overview_en": "Tayfun, an undertaker for the Belgian-Turkish community, must help families decide where their loved ones should be buried.",
-   "original_language": "tr",
-   "countries": [
-    "BE"
-   ],
-   "directors": [
-    "Volkan Üce"
-   ],
-   "tags": [],
-   "trailer_de": "https://www.youtube.com/watch?v=9s8EzpCpNaI",
-   "trailer_en": null,
-   "ratings": {
-    "imdb": null,
-    "metascore": null,
-    "letterboxd": null
-   },
-   "showtimes": [
-    {
-     "cinema": "Filmpalette",
-     "city": "Köln",
-     "datetime": "2026-12-28T17:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=1332363123&showId=3758222174&bgswitch=false&resize=false"
-    }
-   ]
-  },
-  {
    "id": "tt37660515",
    "title_de": "Barrio Triste",
    "title_original": "Barrio Triste",
@@ -16018,20 +16371,6 @@
     "letterboxd": null
    },
    "showtimes": [
-    {
-     "cinema": "Filmpalette",
-     "city": "Köln",
-     "datetime": "2026-12-28T21:15:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=1332363123&showId=3758222353&bgswitch=false&resize=false"
-    },
-    {
-     "cinema": "Lichtspiele Kalk",
-     "city": "Köln",
-     "datetime": "2026-12-28T22:00:00+01:00",
-     "language": "OmU",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132632585"
-    },
     {
      "cinema": "Filmpalette",
      "city": "Köln",
@@ -16242,13 +16581,6 @@
     {
      "cinema": "Weisshaus Kino",
      "city": "Köln",
-     "datetime": "2026-12-28T16:50:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132612473"
-    },
-    {
-     "cinema": "Weisshaus Kino",
-     "city": "Köln",
      "datetime": "2027-01-06T14:50:00+01:00",
      "language": "DE",
      "booking_url": "https://www.kinoheld.de/kino/koeln/weisshaus-kino-koeln/vorstellungen?showId=132798947"
@@ -16328,29 +16660,67 @@
    ]
   },
   {
-   "id": "tt39119853",
-   "title_de": "Kochschule Schwarz",
-   "title_original": "Kochschule Schwarz",
+   "id": "tt38807889",
+   "title_de": "Monster Mia",
+   "title_original": "Monster Mia",
    "year": 2026,
-   "release_date": "2026-12-24",
-   "runtime": 105,
-   "poster": "https://image.tmdb.org/t/p/w342/xyFfRXhrl8zP7j22OMWKwakuoXI.jpg",
+   "release_date": "2026-09-03",
+   "runtime": 83,
+   "poster": "https://image.tmdb.org/t/p/w342/wgYZL3ltYDn5Bhi7XFjTOpfQIln.jpg",
    "genres": [
-    "Drama"
+    "Animation",
+    "Fantasy",
+    "Familie"
    ],
-   "age_rating": 12,
-   "overview_de": "Drama über einen arischen Anwalt und einen jüdischen Koch, die kurz vor dem Ausbruch des Zweiten Weltkriegs eine Kochschule für Juden in München gegründet haben",
-   "overview_en": "Munich, 1938: After his traditional Jewish restaurant was destroyed by the Nazis during Kristallnacht, restaurateur Richard Schwarz and charismatic jack-of-all-trades Edgar Enders hatch a daring plan. They open a sophisticated Jewish cooking school.",
-   "original_language": "de",
+   "age_rating": 0,
+   "overview_de": "Die quirlige Außenseiterin Mia ist fest davon überzeugt: Monster gibt es wirklich! Als sie mit ihrer Monsterbegeisterung zu weit geht, fliegt sie von der Schule und landet ausgerechnet an der schaurig-schönen Finsterwald Academy. Dort entdeckt Mia eine Welt voller Geheimnisse: Fledermäuse unter dem Dach, ein mysteriöser Schulleiter und Mitschüler, die tatsächlich echte Monster sind. Für Mia geht ein Traum in Erfüllung! Doch Menschen sind an der Finsterwald Academy alles andere als willkommen, und so muss Mia allerlei Tricks einsetzen, um selbst als waschechtes Monster durchzugehen. Bis sie hinter die düsteren Pläne von Schulleiter Van Vlad kommt, der alle Menschen in Monster verwandeln will. Jetzt liegt es an Mia, ihre Freunde zu retten und zu beweisen, dass manchmal gerade die ungewöhnlichsten Monster die größten Helden sind.",
+   "overview_en": "12-year-old Mia and her scruffy pet rat Quentin are sent to the mysterious Rotwood Academy after one too many problems at school. The new school gives her the creeps, and Mia needs to figure a way out before the students realize she isn't a monster like them! But the vice principal Van Vlad hosts a particular dislike for humans, and Mia is scared he has seen through her act...",
+   "original_language": "en",
    "countries": [
+    "AT",
     "DE",
-    "AT"
+    "ES"
    ],
    "directors": [
-    "Dani Levy"
+    "Verena Fels"
    ],
    "tags": [],
-   "trailer_de": "https://www.youtube.com/watch?v=MMK9xocmri8",
+   "trailer_de": "https://www.youtube.com/watch?v=RB10MT41GY0",
+   "trailer_en": "https://www.youtube.com/watch?v=CbqDABPksnw",
+   "ratings": {
+    "imdb": null,
+    "metascore": null,
+    "letterboxd": null
+   },
+   "showtimes": [
+    {
+     "cinema": "Lichtspiele Kalk",
+     "city": "Köln",
+     "datetime": "2027-01-03T11:15:00+01:00",
+     "language": "DE",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/lichtspiele-koeln-kalk/vorstellungen?showId=132819537"
+    }
+   ]
+  },
+  {
+   "id": "tt0312323",
+   "title_de": "The ABC Saturday Morning Sneak Preview",
+   "title_original": "The ABC Saturday Morning Sneak Preview",
+   "year": 1995,
+   "release_date": "1995-09-08",
+   "runtime": 22,
+   "poster": null,
+   "genres": [],
+   "age_rating": null,
+   "overview_de": null,
+   "overview_en": "Saturday Morning Preview.",
+   "original_language": "en",
+   "countries": [],
+   "directors": [
+    "Jim Janicek"
+   ],
+   "tags": [],
+   "trailer_de": null,
    "trailer_en": null,
    "ratings": {
     "imdb": null,
@@ -16361,44 +16731,9 @@
     {
      "cinema": "Cinenova",
      "city": "Köln",
-     "datetime": "2026-12-28T15:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132621973"
-    },
-    {
-     "cinema": "Cinenova",
-     "city": "Köln",
-     "datetime": "2026-12-28T20:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132621975"
-    },
-    {
-     "cinema": "Cinenova",
-     "city": "Köln",
-     "datetime": "2026-12-29T14:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132622017"
-    },
-    {
-     "cinema": "Cinenova",
-     "city": "Köln",
-     "datetime": "2026-12-29T20:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132621977"
-    },
-    {
-     "cinema": "Cinenova",
-     "city": "Köln",
-     "datetime": "2026-12-30T15:50:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132621979"
-    },
-    {
-     "cinema": "Cinenova",
-     "city": "Köln",
-     "datetime": "2026-12-30T20:30:00+01:00",
-     "language": "DE",
-     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132621981"
+     "datetime": "2027-01-05T20:00:00+01:00",
+     "language": "OmU",
+     "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132823217"
     }
    ]
   },
@@ -16574,46 +16909,6 @@
      "datetime": "2027-01-27T20:00:00+01:00",
      "language": "OmU",
      "booking_url": "https://www.kinoheld.de/kino/koeln/cinenova-kino-koeln/vorstellungen?showId=132389153"
-    }
-   ]
-  },
-  {
-   "id": "tt31450459",
-   "title_de": "Digger",
-   "title_original": "Digger",
-   "year": 2026,
-   "release_date": "2026-09-28",
-   "runtime": 129,
-   "poster": "https://image.tmdb.org/t/p/w342/d8kX0IXh42znJiBGMRb32O9Iq5w.jpg",
-   "genres": [
-    "Drama",
-    "Komödie"
-   ],
-   "age_rating": 12,
-   "overview_de": "Digger Rockwell, der mächtigste Mann der Welt, begibt sich auf eine verzweifelte Mission, um zu beweisen, dass er der Retter der Menschheit ist, bevor die Katastrophe, die er selbst ausgelöst hat, alles vernichtet.",
-   "overview_en": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
-   "original_language": "en",
-   "countries": [
-    "US"
-   ],
-   "directors": [
-    "Alejandro G. Iñárritu"
-   ],
-   "tags": [],
-   "trailer_de": "https://www.youtube.com/watch?v=qU-7KUMw-tk",
-   "trailer_en": "https://www.youtube.com/watch?v=job8V254NAE",
-   "ratings": {
-    "imdb": null,
-    "metascore": null,
-    "letterboxd": null
-   },
-   "showtimes": [
-    {
-     "cinema": "Kölner Filmhaus",
-     "city": "Köln",
-     "datetime": "2026-12-28T20:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://booking.cinetixx.de/frontend/index.html?cinemaId=2434537641&showId=3743742877&bgswitch=false&resize=false"
     }
    ]
   },
@@ -17804,7 +18099,9 @@
    "countries": [
     "TR"
    ],
-   "directors": [],
+   "directors": [
+    "İsmail Fidan"
+   ],
    "tags": [],
    "trailer_de": "https://www.youtube.com/watch?v=jpYtnWSW_0w",
    "trailer_en": null,
@@ -17814,13 +18111,6 @@
     "letterboxd": null
    },
    "showtimes": [
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T14:10:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=86591000023RFGKYDT"
-    },
     {
      "cinema": "Cinedom",
      "city": "Köln",
@@ -17890,13 +18180,6 @@
     "letterboxd": null
    },
    "showtimes": [
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T17:15:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=D5591000023RFGKYDT"
-    },
     {
      "cinema": "Cinedom",
      "city": "Köln",
@@ -17988,13 +18271,6 @@
     {
      "cinema": "Cinedom",
      "city": "Köln",
-     "datetime": "2026-12-28T19:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=17591000023RFGKYDT"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
      "datetime": "2026-12-29T19:45:00+01:00",
      "language": "DE",
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=27591000023RFGKYDT"
@@ -18054,46 +18330,6 @@
      "datetime": "2027-01-06T19:45:00+01:00",
      "language": "DE",
      "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=11691000023RFGKYDT"
-    }
-   ]
-  },
-  {
-   "id": "sneak preview ansbach",
-   "title_de": "Sneak Preview Ansbach",
-   "title_original": "Sneak Preview Ansbach",
-   "year": null,
-   "release_date": null,
-   "runtime": null,
-   "poster": null,
-   "genres": [],
-   "age_rating": null,
-   "overview_de": null,
-   "overview_en": null,
-   "original_language": null,
-   "countries": [],
-   "directors": [],
-   "tags": [],
-   "trailer_de": null,
-   "trailer_en": null,
-   "ratings": {
-    "imdb": null,
-    "metascore": null,
-    "letterboxd": null
-   },
-   "showtimes": [
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2026-12-28T19:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=95591000023RFGKYDT"
-    },
-    {
-     "cinema": "Cinedom",
-     "city": "Köln",
-     "datetime": "2027-01-04T19:45:00+01:00",
-     "language": "DE",
-     "booking_url": "https://shop.cinedom.de/landingpage?center=9DD10000014AKQLNRG&language=DE&page=seatingplan&performance=A1691000023RFGKYDT"
     }
    ]
   },
